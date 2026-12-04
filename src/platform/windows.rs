@@ -156,10 +156,29 @@ impl NativeBackend {
         self.saved.insert(id, SavedWindow { style, rect, placement });
         Ok(())
     }
-    /// Width/height are outer window pixels, matching the original SetWindowPos.
-    /// Temporarily remove resize constraints, then always put the native style back.
+    /// Width/height are outer window pixels. Apply keeps the window's current
+    /// position (original `apply_size`: GetWindowRect x/y, then resize).
     pub fn apply(&mut self, id: WindowId, size: Size) -> AppResult<()> {
         size.validate()?;
+        validate_window(id)?;
+        unsafe { ShowWindow(hwnd(id), SW_RESTORE); }
+        let current = window_rect(hwnd(id))?;
+        self.place(id, Rect { x: current.x, y: current.y, width: size.width, height: size.height })
+    }
+    /// Grid/Cascade target: position and outer size in one step.
+    pub fn move_window(&mut self, id: WindowId, rect: Rect) -> AppResult<()> {
+        if rect.width <= 0 || rect.height <= 0
+            || rect.x.checked_add(rect.width).is_none() || rect.y.checked_add(rect.height).is_none() {
+            return Err("Invalid target window rectangle".into());
+        }
+        self.place(id, rect)
+    }
+    /// Same sequence as the original `modify_roblox_window(hwnd, x, y, w, h)`:
+    /// strip the frame, ONE SetWindowPos with position and size while the
+    /// window is frameless, then give the frame back with NOMOVE|NOSIZE.
+    /// Resizing again after the frame returns lets Roblox enforce its minimum
+    /// window size, which is why Grid/Cascade previously did not shrink.
+    fn place(&mut self, id: WindowId, rect: Rect) -> AppResult<()> {
         validate_window(id)?;
         let newly_saved = !self.saved.contains_key(&id);
         self.remember(id)?;
@@ -168,12 +187,11 @@ impl NativeBackend {
             let before = get_style(hwnd(id))?;
             let stripped = ((before as u32) & !(WS_CAPTION | WS_THICKFRAME | WS_BORDER)) | WS_POPUP;
             set_style(hwnd(id), stripped as isize)?;
-            let resize = window_rect(hwnd(id)).and_then(|r| position(hwnd(id),
-                Rect { width: size.width, height: size.height, ..r }, SWP_FRAMECHANGED | SWP_SHOWWINDOW));
+            let resize = position(hwnd(id), rect, SWP_FRAMECHANGED | SWP_SHOWWINDOW);
             // Do not leave borderless windows behind, including on a failed resize.
             let restore_style = set_style(hwnd(id), before).and_then(|_| {
                 position(hwnd(id), Rect { x: 0, y: 0, width: 0, height: 0 },
-                    SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE)
+                    SWP_FRAMECHANGED | SWP_NOMOVE | SWP_NOSIZE | SWP_SHOWWINDOW)
             });
             match (resize, restore_style) {
                 (Ok(()), Ok(())) => Ok(()),
@@ -190,15 +208,6 @@ impl NativeBackend {
             return Err(error);
         }
         Ok(())
-    }
-    pub fn move_window(&mut self, id: WindowId, rect: Rect) -> AppResult<()> {
-        if rect.width <= 0 || rect.height <= 0
-            || rect.x.checked_add(rect.width).is_none() || rect.y.checked_add(rect.height).is_none() {
-            return Err("Invalid target window rectangle".into());
-        }
-        self.apply(id, Size { width: rect.width, height: rect.height })?;
-        validate_window(id)?;
-        position(hwnd(id), rect, SWP_SHOWWINDOW)
     }
     pub fn focus(&self, id: WindowId) -> AppResult<()> {
         validate_window(id)?;

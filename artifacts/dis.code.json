@@ -1,0 +1,3747 @@
+{
+  "type": "code",
+  "argcount": 0,
+  "posonlyargcount": 0,
+  "kwonlyargcount": 0,
+  "stacksize": 24,
+  "flags": 0,
+  "code": {
+    "hex": "8000520074005e005201490174015e005201490274025e005201490374035e005201490474045e005202490535021f005e0052034905480674074808740848097409480a740a480b740b480c740c480d740d480e740e480f740f481074101f005e0052044911481274121f002e00527b4f015d072c0000000000000000000000740641075d0250260000000000000000000000000000000000005d0250280000000000000000000000000000000000005d02502a0000000000000000000000000000000000005d165d175d18330674195d1a52072c1a00000000000000000000741b5d1a52082c1a00000000000000000000741c527c741d5d1a52092c1a00000000000000000000741e5d1a520a2c1a00000000000000000000741f5d1a520b2c1a0000000000000000000074205d1a520c2c1a0000000000000000000074215d1a520d2c1a0000000000000000000074225d1a520e2c1a0000000000000000000074235d1a520f2c1a0000000000000000000074245d1a52102c1a0000000000000000000074255d1a52112c1a0000000000000000000074265d1a52122c1a0000000000000000000074275d1a52132c1a0000000000000000000074285d1a52142c1a0000000000000000000074295d1a52152c1a00000000000000000000742a5d1a52162c1a00000000000000000000742b5d1a52172c1a00000000000000000000742c5d1a52182c1a00000000000000000000742d5d1a52192c1a00000000000000000000742e5d1a521a2c1a00000000000000000000742f5d1a521b2c1a0000000000000000000074305d1a521c2c1a0000000000000000000074315d1a521d2c1a0000000000000000000074325d3321005d34340100000000000074355d3621005d1a340100000000000074375d105070000000000000000000000000000000000000210034000000000000001000461f0000770200007439743a5d3a5d3b21005d35340100000000000038120000670300001c00510068015d395d355d3a260000005d3a5d375d39260000004b21000009001e005d0f507000000000000000000000000000000000000021003400000000000000100055005501550275042f0075024610000077020000720156011000460500007122560062034b07000009001e004b12000009001e007504700270017000743c521e1700743d527d521f520152205201522152225223522252245222522552222f06522617006c026c01743e527d521f5201522152225223522252245222522552222f05522717006c026c01743f5e0152285e0252295e04522a5e08522b5e10522c5e20522d5e40522e5e80522f523052315232523352345235523652372f0c74405238170074411500210052391700523a340200000000000074425d42210034000000000000007443523b17007444523c17007445523d17007446523e17007447523f17007448521f52012f01524017006c0274495d035094000000000000000000000000000000000000210052412e00527e4f0152012e015e042c050000000000000000000052423703000000000000744b5d035094000000000000000000000000000000000000210052432e00527f4f012e0052804f0152423703000000000000744c52445d4c50680000000000000000000000000000000000006e00000000000000000052455d4c500a0000000000000000000000000000000000006e00000000000000000052465d4c509a0000000000000000000000000000000000006e00000000000000000052475d4c509c0000000000000000000000000000000000006e00000000000000000052485d4c509e0000000000000000000000000000000000006e00000000000000000052495d4c50a00000000000000000000000000000000000006e000000000000000000524a5d4c50a20000000000000000000000000000000000006e000000000000000000524b5d4c50a40000000000000000000000000000000000006e000000000000000000524c5d4c50a60000000000000000000000000000000000006e000000000000000000524d5d4c50a80000000000000000000000000000000000006e000000000000000000524e5d4c50aa0000000000000000000000000000000000006e000000000000000000524f5d4c50ac0000000000000000000000000000000000006e0000000000000000005d03509400000000000000000000000000000000000021005250525134020000000000007457150021005252170052535d57340300000000000074585e1474595e05745a52541700745b52551700745c150021005256170052055d4c3403000000000000745d150021005257170052583402000000000000745e1500210052591700525a3402000000000000745f525b520152215201522352222f03525c17006c027460525d17007461525e17007462525f170074635260170074645261170074655262170074665281526317006c0174675282521f5201522152225223522252245222522552222f05526417006c026c017468521f520152205201522152225223522252245222522552222f06526517006c0274695284526617006c01746a5267746b52681700746c52691700746d5285526a5e00526b5283526c5201526d5201526e5201526f52012f06527017006c026c01746e5282527117006c01746f5272170074705d6874715e2074725e025d725e012c0a000000000000000000002c080000000000000000000074735273170074745274170074755275170074765276170074775277170074781500210052781700520634020000000000007479527d527917006c01747a5d7b527a38580000640a00001c005d7a210034000000000000001f00520123005201230075021f0075047002700170006900"
+  },
+  "consts": [
+    "Disassembler of Python byte code into mnemonics.",
+    null,
+    [
+      "*"
+    ],
+    [
+      "__all__",
+      "_cache_format",
+      "_inline_cache_entries",
+      "_nb_ops",
+      "_common_constants",
+      "_intrinsic_1_descs",
+      "_intrinsic_2_descs",
+      "_special_method_names",
+      "_specializations",
+      "_specialized_opmap"
+    ],
+    [
+      "get_executor"
+    ],
+    "Instruction",
+    "Bytecode",
+    "CONVERT_VALUE",
+    "SET_FUNCTION_ATTRIBUTE",
+    "ENTER_EXECUTOR",
+    "LOAD_GLOBAL",
+    "LOAD_SMALL_INT",
+    "BINARY_OP",
+    "JUMP_BACKWARD",
+    "FOR_ITER",
+    "SEND",
+    "LOAD_ATTR",
+    "LOAD_SUPER_ATTR",
+    "CALL_INTRINSIC_1",
+    "CALL_INTRINSIC_2",
+    "LOAD_COMMON_CONSTANT",
+    "LOAD_SPECIAL",
+    "LOAD_FAST_LOAD_FAST",
+    "LOAD_FAST_BORROW_LOAD_FAST_BORROW",
+    "STORE_FAST_LOAD_FAST",
+    "STORE_FAST_STORE_FAST",
+    "IS_OP",
+    "CONTAINS_OP",
+    "END_ASYNC_FOR",
+    "CACHE",
+    {
+      "type": "code",
+      "argcount": 2,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 5,
+      "flags": 67108867,
+      "code": {
+        "hex": "80001b005c010000000000000000570152013403000000000000230020005c0200000000000000000600640400001c001f001d004d0469003b031d0069015c0100000000000000005901520234030000000000002300"
+      },
+      "consts": [
+        "Attempts to compile the given source, first as an expression and\nthen as a statement if the first approach fails.\n\nUtility function to accept strings in functions that otherwise\nexpect code objects\n",
+        "eval",
+        "exec"
+      ],
+      "names": [
+        "compile",
+        "SyntaxError"
+      ],
+      "localsplusnames": [
+        "source",
+        "name"
+      ],
+      "localspluskinds": {
+        "hex": "2020"
+      },
+      "filename": "dis.py",
+      "name": "_try_compile",
+      "qualname": "_try_compile",
+      "firstlineno": 72,
+      "linetable": {
+        "hex": "8000f00e03050ddc0f169076a056d30f2cd0082cf8dc0b16f40001050dd9080cf00301050dfae40b129036a016d30b28d00428"
+      },
+      "exceptiontable": {
+        "hex": "820b0e008e0b1c039b011c03"
+      }
+    },
+    "file",
+    "depth",
+    "show_caches",
+    false,
+    "adaptive",
+    "show_offsets",
+    "show_positions",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 6,
+      "stacksize": 12,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005600661100001c005c010000000000000000571356045756520237050000000000001f00520123005c0300000000000000005600520334020000000000002700000000000000640d00001c005600500400000000000000000000000000000000000070005c0300000000000000005600520434020000000000002700000000000000640e00001c005600500600000000000000000000000000000000000070004d5c5c0300000000000000005600520534020000000000002700000000000000640e00001c005600500800000000000000000000000000000000000070004d3d5c0300000000000000005600520634020000000000002700000000000000640e00001c005600500a00000000000000000000000000000000000070004d1e5c0300000000000000005600520734020000000000002700000000000000640d00001c005600500c00000000000000000000000000000000000070005c0300000000000000005600520834020000000000002700000000000000647900001c005c0f000000000000000056005010000000000000000000000000000000000000501300000000000000000000000000000000000034000000000000003401000000000000700756071000464d00007702000072895c15000000000000000056095c16000000000000000034020000000000002700000000000000670300001c004b1d00005c190000000000000000520956082c06000000000000000000005601520a37020000000000001f001b005c1b00000000000000005791572357455606520b37070000000000001f005c1900000000000000005601520a37010000000000001f004b4f000009001e00520123005c0300000000000000005600520d34020000000000002700000000000000641200001c005c1f00000000000000005701572357455606520b37070000000000001f00520123005c15000000000000000056005c2000000000000000005c220000000000000000330234020000000000002700000000000000649000001c005c25000000000000000056003401000000000000700b5e045c2700000000000000005c2900000000000000005c270000000000000000560b3401000000000000340100000000000034010000000000002c0000000000000000000000700c5c2b0000000000000000540156052700000000000000642f00001c005c2700000000000000005c2900000000000000005c2d00000000000000005c270000000000000000560034010000000000005e022c0a00000000000000000000520e3402000000000000340100000000000034010000000000004d015e00560c5603520f3704000000000000700d5c2f0000000000000000560b52103701000000000000700e5c310000000000000000570e560d521137030000000000001f00520123005c15000000000000000056005c28000000000000000034020000000000002700000000000000641200001c005c3300000000000000005701572357455606520b37070000000000001f00520123005c1d000000000000000052125c3500000000000000005600340100000000000050360000000000000000000000000000000000002c06000000000000000000003401000000000000680120005c1c00000000000000000600641900001c00700a5c190000000000000000520c59a1520a37030000000000001f001d005201700a3f0a45014c4a5201700a3f0a690169003b031d006901"
+      },
+      "consts": [
+        "Disassemble classes, methods, functions, and other compiled objects.\n\nWith no argument, disassemble the last traceback.\n\nCompiled objects currently include generator objects, async generator\nobjects, and coroutine objects, all of which store their code object\nin a special attribute.\n",
+        null,
+        [
+          "file",
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ],
+        "__func__",
+        "__code__",
+        "gi_code",
+        "ag_code",
+        "cr_code",
+        "__dict__",
+        "Disassembly of %s:",
+        [
+          "file"
+        ],
+        [
+          "file",
+          "depth",
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ],
+        "Sorry:",
+        "co_code",
+        9999,
+        [
+          "file",
+          "offset_width",
+          "label_width",
+          "show_caches"
+        ],
+        [
+          "labels_map"
+        ],
+        [
+          "arg_resolver",
+          "formatter"
+        ],
+        "don't know how to disassemble %s objects"
+      ],
+      "names": [
+        "distb",
+        "hasattr",
+        "__func__",
+        "__code__",
+        "gi_code",
+        "ag_code",
+        "cr_code",
+        "sorted",
+        "__dict__",
+        "items",
+        "isinstance",
+        "_have_code",
+        "print",
+        "dis",
+        "TypeError",
+        "_disassemble_recursive",
+        "bytes",
+        "bytearray",
+        "_make_labels_map",
+        "len",
+        "str",
+        "Formatter",
+        "max",
+        "ArgResolver",
+        "_disassemble_bytes",
+        "_disassemble_str",
+        "type",
+        "__name__"
+      ],
+      "localsplusnames": [
+        "x",
+        "file",
+        "depth",
+        "show_caches",
+        "adaptive",
+        "show_offsets",
+        "show_positions",
+        "items",
+        "name",
+        "x1",
+        "msg",
+        "labels_map",
+        "label_width",
+        "formatter",
+        "arg_resolver"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "dis",
+      "qualname": "dis",
+      "firstlineno": 85,
+      "linetable": {
+        "hex": "8000f0140008098279dc080d9034b838d81b27f50301094801e1080ee4070e8871902ad7071dd2071dd80c0d8f4a894a8801e4070e8871902ad7071dd2071dd80c0d8f4a894a8901dc091090119049d7091ed2091ed80c0d8f4989498901dc091090119049d7091ed2091ed80c0d8f4989498901dc091090119049d7091ed2091ed80c0d8f4989498801e4070e8871902ad7071dd2071ddc10169071977a917ad71727d11727d31729d3102a8805db181d89488844dc0f1998229c6ad70f29d40f29dc1015d0162aa854d51631b804d5103df002031134dc14179802a855d0565ef000004b025902f50000155a02f4060011169834d71020f30f00191ef410000a1190119049d7091ed2091edc081e9871b035d05c64f0000051025f02f70000096002dc091390419c059c79d01729d7092ad2092adc1525a061d31528880ad816179c239c63a423a06aa32fd31e32d31a33d51633880bdc141da034df4e5aac33ac73b433b473b831b376c001b57ac034d33348d32f49d42b4ad06061d82a35d82a35f4070315378809f408001823a86ad41739880cdc081a9831c039d7084ddc091390419473d7091bd2091bdc08189811a855d0565ef000004b025902f70000095a02e40e17d01842dc181c98519b07d71828d11828f503011929f300010f2af00001092af8f423001821f400011134dc14199828a043d71433d31433fbf003011134fa"
+      },
+      "exceptiontable": {
+        "hex": "c4170f491202c9120b493505c91d0d493005c93005493505"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 5,
+      "stacksize": 10,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005600666400001c001b005c0100000000000000005c020000000000000000520234020000000000002700000000000000641c00001c005c0200000000000000005004000000000000000000000000000000000000500600000000000000000000000000000000000070004d115c020000000000000000500800000000000000000000000000000000000070001b005600500e0000000000000000000000000000000000002700000000000000640f00001c005600500e00000000000000000000000000000000000070004b2000005c11000000000000000056005012000000000000000000000000000000000000501400000000000000000000000000000000000056005016000000000000000000000000000000000000571257345605520437070000000000001f005201230020005c0a00000000000000000600640e00001c001f005c0d0000000000000000520334010000000000005201680269003b031d006901"
+      },
+      "consts": [
+        "Disassemble a traceback (default: last traceback).",
+        null,
+        "last_exc",
+        "no last traceback to disassemble",
+        [
+          "file",
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ]
+      ],
+      "names": [
+        "hasattr",
+        "sys",
+        "last_exc",
+        "__traceback__",
+        "last_traceback",
+        "AttributeError",
+        "RuntimeError",
+        "tb_next",
+        "disassemble",
+        "tb_frame",
+        "f_code",
+        "tb_lasti"
+      ],
+      "localsplusnames": [
+        "tb",
+        "file",
+        "show_caches",
+        "adaptive",
+        "show_offsets",
+        "show_positions"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020"
+      },
+      "filename": "dis.py",
+      "name": "distb",
+      "qualname": "distb",
+      "firstlineno": 139,
+      "linetable": {
+        "hex": "8000e00709827af00206094d01dc0f169473984ad70f27d20f27dc1518975c915cd7152fd1152f9102e41518d71527d115279102f006000f118f6a8f6a886a98729f7a997a9a22dc040f9002970b910bd71022d11022a042a74ba14bb064d05e66f0000053026102f70000056202f8f40700101ef40001094d01dc121ed01f41d31242c804d00c4cf00301094d01fa"
+      },
+      "exceptiontable": {
+        "hex": "8630421800b710421800c21818423003"
+      }
+    },
+    "OPTIMIZED",
+    "NEWLOCALS",
+    "VARARGS",
+    "VARKEYWORDS",
+    "NESTED",
+    "GENERATOR",
+    "NOFREE",
+    "COROUTINE",
+    256,
+    "ITERABLE_COROUTINE",
+    512,
+    "ASYNC_GENERATOR",
+    67108864,
+    "HAS_DOCSTRING",
+    134217728,
+    "METHOD",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 9,
+      "flags": 67108867,
+      "code": {
+        "hex": "80002e0070015c0100000000000000005e2034010000000000001000465c000070025e0156022c0300000000000000000000700357032c01000000000000000000002700000000000000670300001c004b1c0000560150030000000000000000000000000000000000005c040000000000000000500700000000000000000000000000000000000056035c09000000000000000056033401000000000000340200000000000034010000000000001f0057032c1900000000000000000000700056002700000000000000640300001c004b5c00001f004d1c09001e00560150030000000000000000000000000000000000005c0900000000000000005600340100000000000034010000000000001f005201500b000000000000000000000000000000000000560134010000000000002300"
+      },
+      "consts": [
+        "Return pretty representation of code flags.",
+        ", "
+      ],
+      "names": [
+        "range",
+        "append",
+        "COMPILER_FLAG_NAMES",
+        "get",
+        "hex",
+        "join"
+      ],
+      "localsplusnames": [
+        "flags",
+        "names",
+        "i",
+        "flag"
+      ],
+      "localspluskinds": {
+        "hex": "20202020"
+      },
+      "filename": "dis.py",
+      "name": "pretty_flags",
+      "qualname": "pretty_flags",
+      "firstlineno": 170,
+      "linetable": {
+        "hex": "8000e00c0e8045dc0d1290328e598801d80f1090218d748804d80b108f3c8e3cd80c118f4c894cd4192cd71930d11930b014b473b834b379d31941d40c42d80c118d4d8845df13189135d91015f10d000e17f01000090e8f0c890c94539815935ad40820d80b0f8f3989399055d30b1bd0041b"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 1,
+      "flags": 0,
+      "code": {
+        "hex": "610080005d007401520074025eb8740316006f00520117007404520274055600740652032300"
+      },
+      "consts": [
+        "_Unknown",
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 1,
+          "flags": 134217731,
+          "code": {
+            "hex": "800052002300"
+          },
+          "consts": [
+            "<unknown>"
+          ],
+          "names": [],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "__repr__",
+          "qualname": "_Unknown.__repr__",
+          "firstlineno": 185,
+          "linetable": {
+            "hex": "8000d90f1a"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        [],
+        null
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__repr__",
+        "__static_attributes__",
+        "__classdictcell__"
+      ],
+      "localsplusnames": [
+        "__classdict__"
+      ],
+      "localspluskinds": {
+        "hex": "40"
+      },
+      "filename": "dis.py",
+      "name": "_Unknown",
+      "qualname": "_Unknown",
+      "firstlineno": 184,
+      "linetable": {
+        "hex": "f887008000f70201051bf00001051b"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "_Unknown",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005600520134020000000000002700000000000000640d00001c005600500200000000000000000000000000000000000070005c0100000000000000005600520234020000000000002700000000000000640e00001c005600500400000000000000000000000000000000000070004d5c5c0100000000000000005600520334020000000000002700000000000000640e00001c005600500600000000000000000000000000000000000070004d3d5c0100000000000000005600520434020000000000002700000000000000640e00001c005600500800000000000000000000000000000000000070004d1e5c0100000000000000005600520534020000000000002700000000000000640d00001c005600500a00000000000000000000000000000000000070005c0d000000000000000056005c0e000000000000000034020000000000002700000000000000640d00001c005c11000000000000000056005206340200000000000070005c0100000000000000005600520734020000000000002700000000000000640300001c00560023005c13000000000000000052085c1500000000000000005600340100000000000050160000000000000000000000000000000000002c060000000000000000000034010000000000006801"
+      },
+      "consts": [
+        "Helper to handle methods, compiled or raw code objects, and strings.",
+        "__func__",
+        "__code__",
+        "gi_code",
+        "ag_code",
+        "cr_code",
+        "<disassembly>",
+        "co_code",
+        "don't know how to disassemble %s objects"
+      ],
+      "names": [
+        "hasattr",
+        "__func__",
+        "__code__",
+        "gi_code",
+        "ag_code",
+        "cr_code",
+        "isinstance",
+        "str",
+        "_try_compile",
+        "TypeError",
+        "type",
+        "__name__"
+      ],
+      "localsplusnames": [
+        "x"
+      ],
+      "localspluskinds": {
+        "hex": "20"
+      },
+      "filename": "dis.py",
+      "name": "_get_code_object",
+      "qualname": "_get_code_object",
+      "firstlineno": 191,
+      "linetable": {
+        "hex": "8000f40600080f8871902ad7071dd2071dd80c0d8f4a894a8801e4070e8871902ad7071dd2071dd80c0d8f4a894a8901dc091090119049d7091ed2091ed80c0d8f4989498901dc091090119049d7091ed2091ed80c0d8f4989498901dc091090119049d7091ed2091ed80c0d8f4989498801e4071190219453d70719d20719dc0c189811984fd30c2c8801e4070e88719029d7071cd2071cd80f108808dc0a13d0143edc141898119347d71424d11424f503011525f300010b26f000010526"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 3,
+      "flags": 3,
+      "code": {
+        "hex": "80005c00000000000000000056002c1a00000000000000000000700156015c02000000000000000039000000641900001c005c0400000000000000005c02000000000000000056012c1a000000000000000000002c1a00000000000000000000230054002300"
+      },
+      "consts": [
+        null
+      ],
+      "names": [
+        "_all_opname",
+        "deoptmap",
+        "_all_opmap"
+      ],
+      "localsplusnames": [
+        "op",
+        "name"
+      ],
+      "localspluskinds": {
+        "hex": "2020"
+      },
+      "filename": "dis.py",
+      "name": "_deoptop",
+      "qualname": "_deoptop",
+      "firstlineno": 214,
+      "linetable": {
+        "hex": "8000dc0b1690728d3f8044d8292db418d429398c3a94689874956ed50b25d00441b872d00441"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 2,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 3,
+      "code": {
+        "hex": "80005601270000000000000064dd00001c005600500000000000000000000000000000000000000070022e007003520070045c0300000000000000005e005c050000000000000000560234010000000000005e023403000000000000100046970000700557252c1a0000000000000000000057255e012c00000000000000000000002c1a00000000000000000000727656065c06000000000000000038580000643600001c001b005c09000000000000000057053402000000000000700856082700000000000000642200001c005608500f00000000000000000000000000000000000034000000000000005608501100000000000000000000000000000000000034000000000000007276520270045603501300000000000000000000000000000000000056065015000000000000000000000000000000000000340000000000000034010000000000001f005603501300000000000000000000000000000000000056075015000000000000000000000000000000000000340000000000000034010000000000001f004b99000009001e0056042700000000000000670300001c00560223005203501700000000000000000000000000000000000056033401000000000000230056005018000000000000000000000000000000000000230020005c0a00000000000000005c0c000000000000000033020600640600001c001f00520170081d004ca769003b031d006901"
+      },
+      "consts": [
+        false,
+        null,
+        true,
+        {
+          "hex": ""
+        }
+      ],
+      "names": [
+        "_co_code_adaptive",
+        "range",
+        "len",
+        "ENTER_EXECUTOR",
+        "get_executor",
+        "ValueError",
+        "RuntimeError",
+        "get_opcode",
+        "get_oparg",
+        "append",
+        "to_bytes",
+        "join",
+        "co_code"
+      ],
+      "localsplusnames": [
+        "co",
+        "adaptive",
+        "code",
+        "res",
+        "found",
+        "i",
+        "op",
+        "arg",
+        "ex"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_code_array",
+      "qualname": "_get_code_array",
+      "firstlineno": 218,
+      "linetable": {
+        "hex": "8000df070fd80f11d70f23d10f238804d80e108803d810158805dc111690719c2398649b29a051d611278841d8161a95679874a061a5439d799003d80f11945ed40f23f00203111edc1925a062d3192c9042f708001416d81e209f6d996d9b6fa872af7ca97cab7e9803d81c209045e00c0f8f4a894a9072977b917b937dd40c25d80c0f8f4a894a9073977c917c937ed60c26f11b001228f71c001c218874d00833a063a768a168a873a36dd00833e00f118f7a897ad00819f8f417001923a44cd01731f40001111ed8191d9242f00301111efa"
+      },
+      "exceptiontable": {
+        "hex": "c1140b433102c33113440705c40601440705"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 5,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005c0300000000000000005600340100000000000034010000000000002300"
+      },
+      "consts": [
+        "Formatted details of methods, functions, or code."
+      ],
+      "names": [
+        "_format_code_info",
+        "_get_code_object"
+      ],
+      "localsplusnames": [
+        "x"
+      ],
+      "localspluskinds": {
+        "hex": "20"
+      },
+      "filename": "dis.py",
+      "name": "code_info",
+      "qualname": "code_info",
+      "firstlineno": 241,
+      "linetable": {
+        "hex": "8000e40b1cd41d2da861d31d30d30b31d00431"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 3,
+      "code": {
+        "hex": "80002e007001560150010000000000000000000000000000000000005200560050020000000000000000000000000000000000002c060000000000000000000034010000000000001f00560150010000000000000000000000000000000000005201560050040000000000000000000000000000000000002c060000000000000000000034010000000000001f00560150010000000000000000000000000000000000005202560050060000000000000000000000000000000000002c060000000000000000000034010000000000001f00560150010000000000000000000000000000000000005203560050080000000000000000000000000000000000002c060000000000000000000034010000000000001f005601500100000000000000000000000000000000000052045600500a0000000000000000000000000000000000002c060000000000000000000034010000000000001f005601500100000000000000000000000000000000000052055600500c0000000000000000000000000000000000002c060000000000000000000034010000000000001f005601500100000000000000000000000000000000000052065600500e0000000000000000000000000000000000002c060000000000000000000034010000000000001f005601500100000000000000000000000000000000000052075c1100000000000000005600501200000000000000000000000000000000000034010000000000002c060000000000000000000034010000000000001f00560050140000000000000000000000000000000000002700000000000000644600001c0056015001000000000000000000000000000000000000520834010000000000001f005c1700000000000000005600501400000000000000000000000000000000000034010000000000001000461b0000700256015001000000000000000000000000000000000000520956022c060000000000000000000034010000000000001f004b1d000009001e00560050180000000000000000000000000000000000002700000000000000644600001c0056015001000000000000000000000000000000000000520a34010000000000001f005c1700000000000000005600501800000000000000000000000000000000000034010000000000001000461b0000700356015001000000000000000000000000000000000000520b56032c060000000000000000000034010000000000001f004b1d000009001e005600501a0000000000000000000000000000000000002700000000000000644600001c0056015001000000000000000000000000000000000000520c34010000000000001f005c1700000000000000005600501a00000000000000000000000000000000000034010000000000001000461b0000700356015001000000000000000000000000000000000000520b56032c060000000000000000000034010000000000001f004b1d000009001e005600501c0000000000000000000000000000000000002700000000000000644600001c0056015001000000000000000000000000000000000000520d34010000000000001f005c1700000000000000005600501c00000000000000000000000000000000000034010000000000001000461b0000700356015001000000000000000000000000000000000000520b56032c060000000000000000000034010000000000001f004b1d000009001e005600501e0000000000000000000000000000000000002700000000000000644600001c0056015001000000000000000000000000000000000000520e34010000000000001f005c1700000000000000005600501e00000000000000000000000000000000000034010000000000001000461b0000700356015001000000000000000000000000000000000000520b56032c060000000000000000000034010000000000001f004b1d000009001e00520f5021000000000000000000000000000000000000560134010000000000002300"
+      },
+      "consts": [
+        "Name:              %s",
+        "Filename:          %s",
+        "Argument count:    %s",
+        "Positional-only arguments: %s",
+        "Kw-only arguments: %s",
+        "Number of locals:  %s",
+        "Stack size:        %s",
+        "Flags:             %s",
+        "Constants:",
+        "%4d: %r",
+        "Names:",
+        "%4d: %s",
+        "Variable names:",
+        "Free variables:",
+        "Cell variables:",
+        "\n"
+      ],
+      "names": [
+        "append",
+        "co_name",
+        "co_filename",
+        "co_argcount",
+        "co_posonlyargcount",
+        "co_kwonlyargcount",
+        "co_nlocals",
+        "co_stacksize",
+        "pretty_flags",
+        "co_flags",
+        "co_consts",
+        "enumerate",
+        "co_names",
+        "co_varnames",
+        "co_freevars",
+        "co_cellvars",
+        "join"
+      ],
+      "localsplusnames": [
+        "co",
+        "lines",
+        "i_c",
+        "i_n"
+      ],
+      "localspluskinds": {
+        "hex": "20202020"
+      },
+      "filename": "dis.py",
+      "name": "_format_code_info",
+      "qualname": "_format_code_info",
+      "firstlineno": 245,
+      "linetable": {
+        "hex": "8000d80c0e8045d80409874c814cd01128a832af3aa93ad51135d40436d80409874c814cd01128a832af3ea93ed51139d4043ad80409874c814cd01128a832af3ea93ed51139d4043ad80409874c814cd01130b032d73348d13348d51148d40449d80409874c814cd01128a832d72b3fd12b3fd5113fd40440d80409874c814cd01128a832af3da93dd51138d40439d80409874c814cd01128a832af3fa93fd5113ad4043bd80409874c814cd01128ac3cb802bf0bb90bd32b44d51144d40445d80709877c877c807cd8080d8f0c890c905cd40822dc131c98529f5c995cd6132a8843d80c118f4c894c9819a0539d1fd60c29f10300142be00709877b877b807bd8080d8f0c890c9058d4081edc131c98529f5b995bd613298843d80c118f4c894c9819a0539d1fd60c29f10300142ae00709877e877e807ed8080d8f0c890cd01526d40827dc131c98529f5e995ed6132c8843d80c118f4c894c9819a0539d1fd60c29f10300142de00709877e877e807ed8080d8f0c890cd01526d40827dc131c98529f5e995ed6132c8843d80c118f4c894c9819a0539d1fd60c29f10300142de00709877e877e807ed8080d8f0c890cd01526d40827dc131c98529f5e995ed6132c8843d80c118f4c894c9819a0539d1fd60c29f10300142de00b0f8f3989399055d30b1bd0041b"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 1,
+      "stacksize": 5,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005c030000000000000000560034010000000000005601520137020000000000001f0052022300"
+      },
+      "consts": [
+        "Print details of methods, functions, or code to *file*.\n\nIf *file* is not provided, the output is printed on stdout.\n",
+        [
+          "file"
+        ],
+        null
+      ],
+      "names": [
+        "print",
+        "code_info"
+      ],
+      "localsplusnames": [
+        "co",
+        "file"
+      ],
+      "localspluskinds": {
+        "hex": "2020"
+      },
+      "filename": "dis.py",
+      "name": "show_code",
+      "qualname": "show_code",
+      "firstlineno": 277,
+      "linetable": {
+        "hex": "8000f40a00050a8c2990428b2d9864d70423"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "Positions",
+    [
+      "defaults"
+    ],
+    "_Instruction",
+    "Human readable name for operation",
+    "Numeric code for operation",
+    "Numeric argument to operation (if any), otherwise None",
+    "Resolved arg value (if known), otherwise same as arg",
+    "Human readable description of operation argument",
+    "Start index of operation within bytecode sequence",
+    "Start index of operation within bytecode sequence, including extended args if present; otherwise equal to Instruction.offset",
+    "True if this opcode starts a source line, otherwise False",
+    "source line number associated with this opcode (if any), otherwise None",
+    "A label (int > 0) if this instruction is a jump target, otherwise None",
+    "dis.Positions object holding the span of source code covered by this instruction",
+    "list of (name, size, data), one for each cache entry of the instruction",
+    "_ExceptionTableEntryBase",
+    "start end target depth lasti",
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 1,
+      "flags": 0,
+      "code": {
+        "hex": "80005d00740152007402520174035202740452032300"
+      },
+      "consts": [
+        "_ExceptionTableEntry",
+        333,
+        [],
+        null
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__static_attributes__"
+      ],
+      "localsplusnames": [],
+      "localspluskinds": {
+        "hex": ""
+      },
+      "filename": "dis.py",
+      "name": "_ExceptionTableEntry",
+      "qualname": "_ExceptionTableEntry",
+      "firstlineno": 333,
+      "linetable": {
+        "hex": "8600db0408"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "_ExceptionTableEntry",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 4,
+      "flags": 3,
+      "code": {
+        "hex": "80005c0000000000000000005002000000000000000000000000000000000000210056005e0034020000000000002300"
+      },
+      "consts": [
+        0
+      ],
+      "names": [
+        "_inline_cache_entries",
+        "get"
+      ],
+      "localsplusnames": [
+        "opname"
+      ],
+      "localspluskinds": {
+        "hex": "20"
+      },
+      "filename": "dis.py",
+      "name": "_get_cache_size",
+      "qualname": "_get_cache_size",
+      "firstlineno": 339,
+      "linetable": {
+        "hex": "8000dc0b20d70b24d20b24a056a851d30b2fd0042f"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 3,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 4,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005600340100000000000070035c0300000000000000005c04000000000000000056032c1a000000000000000000003401000000000000700456035c06000000000000000039000000643e00001c005c090000000000000000560334010000000000002700000000000000640400001c0056012900700156025e022c000000000000000000000056015e022c05000000000000000000002c0000000000000000000000700556055e0256042c05000000000000000000002c0d0000000000000000000070055605230056035c0a000000000000000039000000640c00001c0056015e022c05000000000000000000007005560523005201700556052300"
+      },
+      "consts": [
+        "Gets the bytecode offset of the jump target if this is a jump instruction.\n\nOtherwise return None.\n",
+        null
+      ],
+      "names": [
+        "_deoptop",
+        "_get_cache_size",
+        "_all_opname",
+        "hasjrel",
+        "_is_backward_jump",
+        "hasjabs"
+      ],
+      "localsplusnames": [
+        "op",
+        "arg",
+        "offset",
+        "deop",
+        "caches",
+        "target"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_jump_target",
+      "qualname": "_get_jump_target",
+      "firstlineno": 342,
+      "linetable": {
+        "hex": "8000f40a000c1490428b3c8044dc0d1c9c5ba814d51d2ed30d2f8046d8070b8c77847fdc0b1c9854d70b22d20b22d8131690248843d811179821951a9863a0219d65d511238806d8080e90219066952ad5081c8806f00a000c12804df009000a0e94178c1fd81114905195158806f006000c12804df0030012168806d80b11804d"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 3,
+      "flags": 0,
+      "code": {
+        "hex": "610080005d007401520074025201740316006f00520274045d05520e520417006c01340000000000000074065d0752051700340000000000000074085d0752061700340000000000000074095d07520717003400000000000000740a5d07520817003400000000000000740b5d07520917003400000000000000740c5d07520a17003400000000000000740d5d07520b17003400000000000000740e520c1700740f520d74105600741152032300"
+      },
+      "consts": [
+        "Instruction",
+        360,
+        "Details for a bytecode operation.\n\nDefined fields:\n  opname - human readable name for operation\n  opcode - numeric code for operation\n  arg - numeric argument to operation (if any), otherwise None\n  argval - resolved arg value (if known), otherwise same as arg\n  argrepr - human readable description of operation argument\n  offset - start index of operation within bytecode sequence\n  start_offset - start index of operation within bytecode sequence including extended args if present;\n                 otherwise equal to Instruction.offset\n  starts_line - True if this opcode starts a source line, otherwise False\n  line_number - source line number associated with this opcode (if any), otherwise None\n  label - A label if this instruction is a jump target, otherwise None\n  positions - Optional dis.Positions object holding the span of source code\n              covered by this instruction\n  cache_info - information about the format and content of the instruction's cache\n                 entries (if any)\n",
+        null,
+        {
+          "type": "code",
+          "argcount": 11,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 14,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005c01000000000000000056005c02000000000000000056002c1a000000000000000000005712573457565778579a340c0000000000002300"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "Instruction",
+            "_all_opmap"
+          ],
+          "localsplusnames": [
+            "opname",
+            "arg",
+            "argval",
+            "argrepr",
+            "offset",
+            "start_offset",
+            "starts_line",
+            "line_number",
+            "label",
+            "positions",
+            "cache_info"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "make",
+          "qualname": "Instruction.make",
+          "firstlineno": 381,
+          "linetable": {
+            "hex": "8000f40a00101b9836a43aa866d52335b073c047d81b27b06bc829f30301106101f00001096101"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 1,
+          "flags": 201326595,
+          "code": {
+            "hex": "8000560050000000000000000000000000000000000000002300"
+          },
+          "consts": [
+            "Alias for Instruction.arg."
+          ],
+          "names": [
+            "arg"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "oparg",
+          "qualname": "Instruction.oparg",
+          "firstlineno": 389,
+          "linetable": {
+            "hex": "8000f0060010148f788978880f"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 3,
+          "flags": 201326595,
+          "code": {
+            "hex": "80005c0100000000000000005600500200000000000000000000000000000000000034010000000000002300"
+          },
+          "consts": [
+            "Numeric code for the base operation if operation is specialized.\n\nOtherwise equal to Instruction.opcode.\n"
+          ],
+          "names": [
+            "_deoptop",
+            "opcode"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "baseopcode",
+          "qualname": "Instruction.baseopcode",
+          "firstlineno": 394,
+          "linetable": {
+            "hex": "8000f40c00101898049f0b990bd30f24d00824"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 2,
+          "flags": 201326595,
+          "code": {
+            "hex": "80005c000000000000000000560050020000000000000000000000000000000000002c1a000000000000000000002300"
+          },
+          "consts": [
+            "Human readable name for the base operation if operation is specialized.\n\nOtherwise equal to Instruction.opname.\n"
+          ],
+          "names": [
+            "opname",
+            "baseopcode"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "baseopname",
+          "qualname": "Instruction.baseopname",
+          "firstlineno": 402,
+          "linetable": {
+            "hex": "8000f40c0010169064976f916fd50f26d00826"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 2,
+          "flags": 201326595,
+          "code": {
+            "hex": "8000560050000000000000000000000000000000000000005e022c00000000000000000000002300"
+          },
+          "consts": [
+            "Start index of the cache entries following the operation."
+          ],
+          "names": [
+            "offset"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "cache_offset",
+          "qualname": "Instruction.cache_offset",
+          "firstlineno": 410,
+          "linetable": {
+            "hex": "8000f0060010148f7b897b98518d7fd0081e"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 5,
+          "flags": 201326595,
+          "code": {
+            "hex": "8000560050000000000000000000000000000000000000005c0300000000000000005c040000000000000000560050060000000000000000000000000000000000002c1a0000000000000000000034010000000000005e022c05000000000000000000002c00000000000000000000002300"
+          },
+          "consts": [
+            "End index of the cache entries following the operation."
+          ],
+          "names": [
+            "cache_offset",
+            "_get_cache_size",
+            "_all_opname",
+            "opcode"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "end_offset",
+          "qualname": "Instruction.end_offset",
+          "firstlineno": 415,
+          "linetable": {
+            "hex": "8000f006001014d70f20d10f20a43fb43bb874bf7bb97bd5334bd3234cc851d5234ed50f4ed0084e"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 5,
+          "flags": 201326595,
+          "code": {
+            "hex": "80005c01000000000000000056005002000000000000000000000000000000000000560050040000000000000000000000000000000000005600500600000000000000000000000000000000000034030000000000002300"
+          },
+          "consts": [
+            "Bytecode index of the jump target if this is a jump operation.\n\nOtherwise return None.\n"
+          ],
+          "names": [
+            "_get_jump_target",
+            "opcode",
+            "arg",
+            "offset"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "jump_target",
+          "qualname": "Instruction.jump_target",
+          "firstlineno": 420,
+          "linetable": {
+            "hex": "8000f40c001020a004a70ba10ba854af58a958b074b77bb17bd30f43d00843"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 2,
+          "flags": 201326595,
+          "code": {
+            "hex": "80005600500000000000000000000000000000000000000052014a012300"
+          },
+          "consts": [
+            "True if other code jumps to here, otherwise False",
+            null
+          ],
+          "names": [
+            "label"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "is_jump_target",
+          "qualname": "Instruction.is_jump_target",
+          "firstlineno": 428,
+          "linetable": {
+            "hex": "8000f0060010148f7a897aa014d00f25d00825"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 4,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005c00000000000000000050020000000000000000000000000000000000002100340000000000000070015c0500000000000000005601520037010000000000007002560250070000000000000000000000000000000000005600520134020000000000001f005601500900000000000000000000000000000000000034000000000000002300"
+          },
+          "consts": [
+            [
+              "file"
+            ],
+            false
+          ],
+          "names": [
+            "io",
+            "StringIO",
+            "Formatter",
+            "print_instruction",
+            "getvalue"
+          ],
+          "localsplusnames": [
+            "self",
+            "output",
+            "formatter"
+          ],
+          "localspluskinds": {
+            "hex": "202020"
+          },
+          "filename": "dis.py",
+          "name": "__str__",
+          "qualname": "Instruction.__str__",
+          "firstlineno": 433,
+          "linetable": {
+            "hex": "8000dc1113971b921b931d8806dc141da036d4142a8809d80811d70823d10823a044a825d40830d80f158f7f897fd30f20d00820"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        [],
+        [
+          null,
+          null,
+          null
+        ]
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__doc__",
+        "staticmethod",
+        "make",
+        "property",
+        "oparg",
+        "baseopcode",
+        "baseopname",
+        "cache_offset",
+        "end_offset",
+        "jump_target",
+        "is_jump_target",
+        "__str__",
+        "__static_attributes__",
+        "__classdictcell__"
+      ],
+      "localsplusnames": [
+        "__classdict__"
+      ],
+      "localspluskinds": {
+        "hex": "40"
+      },
+      "filename": "dis.py",
+      "name": "Instruction",
+      "qualname": "Instruction",
+      "firstlineno": 360,
+      "linetable": {
+        "hex": "f887008000f102120508f028000612f30205056101f303000612f00205056101f00e00060ef102020518f30300060ef002020518f00800060ef102050525f30300060ef002050525f00e00060ef102050527f30300060ef002050527f00e00060ef10202051ff30300060ef00202051ff00800060ef10202054f01f30300060ef00202054f01f00800060ef10205054401f30300060ef00205054401f00e00060ef102020526f30300060ef002020526f708040521f000040521"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 3,
+      "flags": 0,
+      "code": {
+        "hex": "610080005d007401520074025201740316006f00520a520452032f01520517006c026c017404520b520617006c017405520717007406520817007407520974085600740952022300"
+      },
+      "consts": [
+        "Formatter",
+        440,
+        null,
+        false,
+        "show_positions",
+        {
+          "type": "code",
+          "argcount": 7,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 1,
+          "stacksize": 2,
+          "flags": 201326595,
+          "code": {
+            "hex": "800057106e00000000000000000057206e01000000000000000057306e02000000000000000057406e03000000000000000057606e04000000000000000057706e05000000000000000052012300"
+          },
+          "consts": [
+            "Create a Formatter\n\n*file* where to write the output\n*lineno_width* sets the width of the source location field (0 omits it).\nShould be large enough for a line number or full positions (depending\non the value of *show_positions*).\n*offset_width* sets the width of the instruction offset field\n*label_width* sets the width of the label field\n*show_caches* is a boolean indicating whether to display cache lines\n*show_positions* is a boolean indicating whether full positions should\nbe reported instead of only the line numbers.\n",
+            null
+          ],
+          "names": [
+            "file",
+            "lineno_width",
+            "offset_width",
+            "label_width",
+            "show_caches",
+            "show_positions"
+          ],
+          "localsplusnames": [
+            "self",
+            "file",
+            "lineno_width",
+            "offset_width",
+            "label_width",
+            "line_offset",
+            "show_caches",
+            "show_positions"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "__init__",
+          "qualname": "Formatter.__init__",
+          "firstlineno": 442,
+          "linetable": {
+            "hex": "8000f01c0015198c09d81c28d40819d81c28d40819d81b26d40818d81b26d40818d81e2cd6081b"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 3,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 17,
+          "flags": 134217731,
+          "code": {
+            "hex": "800056005001000000000000000000000000000000000000571234020000000000001f0056005002000000000000000000000000000000000000270000000000000064b900001c0056015004000000000000000000000000000000000000270000000000000064a500001c005601500600000000000000000000000000000000000070035601500400000000000000000000000000000000000010004686000077030000724570065c09000000000000000056053401000000000000100046710000700756035e022c0d00000000000000000000700356075e0038580000642b00001c0056040c0052015c0a0000000000000000500d00000000000000000000000000000000000056065c0e0000000000000000501000000000000000000000000000000000000034020000000000000c00320370084d0252027008560050010000000000000000000000000000000000005c13000000000000000052035c1400000000000000005e0052045783560352055204520456015016000000000000000000000000000000000000340b000000000000520534020000000000001f004b73000009001e004b88000009001e00520423005204230052042300"
+          },
+          "consts": [
+            2,
+            ": ",
+            "",
+            "CACHE",
+            null,
+            false
+          ],
+          "names": [
+            "print_instruction_line",
+            "show_caches",
+            "cache_info",
+            "offset",
+            "range",
+            "int",
+            "from_bytes",
+            "sys",
+            "byteorder",
+            "Instruction",
+            "CACHE",
+            "positions"
+          ],
+          "localsplusnames": [
+            "self",
+            "instr",
+            "mark_as_current",
+            "offset",
+            "name",
+            "size",
+            "data",
+            "i",
+            "argrepr"
+          ],
+          "localspluskinds": {
+            "hex": "202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "print_instruction",
+          "qualname": "Formatter.print_instruction",
+          "firstlineno": 463,
+          "linetable": {
+            "hex": "8000d8080cd70823d10823a045d4083bd80b0fd70b1bd70b1bd00b1ba005d72030d72030d02030d8151a975c915c8846d82429d72434d42434d1102090049844dc191e98749e1b9041d8141a9861954b9046f00600181998419476d82529a046a822ac53af5ea95eb844c423c72dc12dd32d50d02c51d022529907e022249807d81418d7142fd1142fdc1823a047ac55b041b074b857c866d82429a834b014b075b77fb17ff30301194801e0181df60703151ff311001a25f303002535f105002131d10b1b"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 3,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 8,
+          "flags": 201326595,
+          "code": {
+            "hex": "800056005000000000000000000000000000000000000000700356005002000000000000000000000000000000000000700456005004000000000000000000000000000000000000700556035e00388400003b012700000000000000642400001c001f00560150060000000000000000000000000000000000003b012700000000000000641000001c001f00560150080000000000000000000000000000000000005e0038840000700656062700000000000000641700001c005c0b00000000000000005600500c000000000000000000000000000000000000520137010000000000001f002e007007560327000000000000004501646600001c005600500e000000000000000000000000000000000000270000000000000064d800001c00560150100000000000000000000000000000000000003b017008270000000000000064ab00001c005c1200000000000000003b0151034a00641c00001c001f0052021700560810003400000000000000460c00002700000000000000640300001c004b0b00001e0052034d1109001e0052044d0d21005202170056081000340000000000000034010000000000002700000000000000640800001c005c14000000000000000070094d555c1600000000000000003b0151024a00641400001c001f002e0052051700560810003400000000000000460300004e024b05000009001e0035064d0d2100520517005608100034000000000000003401000000000000700a560a5e002c1a000000000000000000000c005206560a5e022c1a000000000000000000000c005207560a5e012c1a000000000000000000000c005206560a5e032c1a000000000000000000000c00320770095607501900000000000000000000000000000000000057930c000d0034010000000000001f004d9556075019000000000000000000000000000000000000520856032c050000000000000000000034010000000000001f004d7c560150060000000000000000000000000000000000002700000000000000645300001c005601501a000000000000000000000000000000000000650300001c00520a4d01520b700b57b32c0600000000000000000000700b5601501a000000000000000000000000000000000000660700001c005c1400000000000000004d0b5601501a000000000000000000000000000000000000700c5607501900000000000000000000000000000000000057bc2c060000000000000000000034010000000000001f004d1856075019000000000000000000000000000000000000520856032c050000000000000000000034010000000000001f005601501c000000000000000000000000000000000000652800001c00520c5601501c0000000000000000000000000000000000000c0052063203700d56075019000000000000000000000000000000000000560d520d56050c0032020d0034010000000000001f004d1856075019000000000000000000000000000000000000520856052c050000000000000000000034010000000000001f0056045e0038940000642c00001c00560750190000000000000000000000000000000000005c1f0000000000000000560150080000000000000000000000000000000000003401000000000000520d56040c0032020d00520e320234010000000000001f0056022700000000000000641300001c0056075019000000000000000000000000000000000000520f34010000000000001f004d1156075019000000000000000000000000000000000000521034010000000000001f00560750190000000000000000000000000000000000005601502000000000000000000000000000000000000050230000000000000000000000000000000000005c240000000000000000340100000000000034010000000000001f005601502600000000000000000000000000000000000065b900001c005c1f0000000000000000560150260000000000000000000000000000000000003401000000000000700e5c2900000000000000005e005c2b00000000000000005601502000000000000000000000000000000000000034010000000000005c2400000000000000002c0a000000000000000000003402000000000000700f560750190000000000000000000000000000000000005c1f0000000000000000560150260000000000000000000000000000000000003401000000000000502d0000000000000000000000000000000000005c2e0000000000000000560f2c0a00000000000000000000340100000000000034010000000000001f00560150300000000000000000000000000000000000002700000000000000642a00001c00560750190000000000000000000000000000000000005211560150300000000000000000000000000000000000002c000000000000000000000052122c000000000000000000000034010000000000001f005c0b00000000000000005208503300000000000000000000000000000000000056073401000000000000503500000000000000000000000000000000000034000000000000005600500c000000000000000000000000000000000000520137020000000000001f0052092300"
+          },
+          "consts": [
+            "Format instruction details for inclusion in disassembly output.",
+            [
+              "file"
+            ],
+            {
+              "type": "code",
+              "argcount": 1,
+              "posonlyargcount": 0,
+              "kwonlyargcount": 0,
+              "stacksize": 3,
+              "flags": 51,
+              "code": {
+                "hex": "22001f008000540046080000711152004a00780080051f004b0a000009001e005200230035036901"
+              },
+              "consts": [
+                null
+              ],
+              "names": [],
+              "localsplusnames": [
+                ".0",
+                "p"
+              ],
+              "localspluskinds": {
+                "hex": "2020"
+              },
+              "filename": "dis.py",
+              "name": "<genexpr>",
+              "qualname": "Formatter.print_instruction_line.<locals>.<genexpr>",
+              "firstlineno": 499,
+              "linetable": {
+                "hex": "e9008000d01a3ea96fa811a0049d39ab6ff9"
+              },
+              "exceptiontable": {
+                "hex": "82101201"
+              }
+            },
+            false,
+            true,
+            {
+              "type": "code",
+              "argcount": 1,
+              "posonlyargcount": 0,
+              "kwonlyargcount": 0,
+              "stacksize": 2,
+              "flags": 51,
+              "code": {
+                "hex": "22001f0080005400460c00007111660300001c0052014d015401780080051f004b0e000009001e005200230035036901"
+              },
+              "consts": [
+                null,
+                "?"
+              ],
+              "names": [],
+              "localsplusnames": [
+                ".0",
+                "p"
+              ],
+              "localspluskinds": {
+                "hex": "2020"
+              },
+              "filename": "dis.py",
+              "name": "<genexpr>",
+              "qualname": "Formatter.print_instruction_line.<locals>.<genexpr>",
+              "firstlineno": 502,
+              "linetable": {
+                "hex": "e9008000d02254c14fb871aa29a133b811d4233ac34ff9"
+              },
+              "exceptiontable": {
+                "hex": "82141601"
+              }
+            },
+            ":",
+            "-",
+            " ",
+            null,
+            "%%%dd",
+            "%%%ds",
+            "L",
+            ">",
+            "  ",
+            "-->",
+            "   ",
+            "(",
+            ")"
+          ],
+          "names": [
+            "lineno_width",
+            "offset_width",
+            "label_width",
+            "starts_line",
+            "offset",
+            "print",
+            "file",
+            "show_positions",
+            "positions",
+            "all",
+            "_NO_LINENO",
+            "tuple",
+            "append",
+            "line_number",
+            "label",
+            "repr",
+            "opname",
+            "ljust",
+            "_OPNAME_WIDTH",
+            "arg",
+            "max",
+            "len",
+            "rjust",
+            "_OPARG_WIDTH",
+            "argrepr",
+            "join",
+            "rstrip"
+          ],
+          "localsplusnames": [
+            "self",
+            "instr",
+            "mark_as_current",
+            "lineno_width",
+            "offset_width",
+            "label_width",
+            "new_source_line",
+            "fields",
+            "instr_positions",
+            "positions_str",
+            "ps",
+            "lineno_fmt",
+            "lineno",
+            "lbl",
+            "arg",
+            "opname_excess"
+          ],
+          "localspluskinds": {
+            "hex": "20202020202020202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "print_instruction_line",
+          "qualname": "Formatter.print_instruction_line",
+          "firstlineno": 481,
+          "linetable": {
+            "hex": "8000e0171bd71728d11728880cd8171bd71728d11728880cd8161ad71626d11626880be01b27a821d11b2bf700021c2cf000021c2cd81b20d71b2cd11b2cf703021c2cf000021c2ce01b209f3c993ca821d11b2bf005000918f706000c1bdc0c11907497799179d50c21e011138806e70b17883cd80f13d70f22d70f22d00f22e0262ba76fa16fd01335903fd61335df171a9373d11a3ea96fd31a3e977397739273d11a3ea96fd31a3ed7173ed2173edc2832990de71d229c55d12254c14fd322549f559955d12254c14fd32254d31d549802d82b2da861ad35a827b011b032b061b535b027b811b832b861bd35b827c011c032c061c535c027d0284a980dd8141a974d914da05db03ed02442d51444e0141a974d914da023a80cd52234d51435e01318d71324d71324d01324d82c31d72c3dd12c3dd22c49a117c877904ad8212bd5213a904ad82b30d72b3cd12b3cd22b449d5ac825d74a5bd14a5b9046d8141a974d914da02ad52235d51436e0141a974d914da023a80cd52234d41435e00b108f3b893bd20b22d814159065976b916b905da021d012248843d80c128f4d894d9853a011a03ba02da00fd01c30d50c32e00c128f4d894d9823a00bd51a2bd40c2ce00b179821d40b1bd80c128f4d894d9c54a025a72ca12cd31d2fb001b02cb01ed02f3fd01c40c002d01a43d40c44e70b1ad80c128f4d894d9825d50c20e00c128f4d894d9825d40c20e0080e8f0d890d9065976c916cd71628d11628ac1dd31637d40838e00b108f398939d20b20dc1216907597799179932f8843f408001d20a001a433a075a77ca17cd32334b47dd52344d31c45884dd80c128f4d894d9c2498759f7999799b2fd71a2fd11a2fb40cb87dd5304cd31a4dd40c4ee00f148f7d8f7d887dd81016970d910d9863a045a74da14dd51e31b043d51e37d41038dc080d88638f6889689076d30e1ed70e25d10e25d30e27a864af69a969d70838"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 2,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 13,
+          "flags": 134217731,
+          "code": {
+            "hex": "800056005000000000000000000000000000000000000000700256012700000000000000647900001c005c03000000000000000052005602520137020000000000001f0056011000466300007003560350040000000000000000000000000000000000002700000000000000640300001c0052024d01520370045603500600000000000000000000000000000000000070055603500800000000000000000000000000000000000070065603500a00000000000000000000000000000000000070075c030000000000000000520456050c00520556060c00520656070c0052075603500c0000000000000000000000000000000000000c00520856040c00320a5602520137020000000000001f004b65000009001e005209230052092300"
+          },
+          "consts": [
+            "ExceptionTable:",
+            [
+              "file"
+            ],
+            " lasti",
+            "",
+            "  L",
+            " to L",
+            " -> L",
+            " [",
+            "]",
+            null
+          ],
+          "names": [
+            "file",
+            "print",
+            "lasti",
+            "start_label",
+            "end_label",
+            "target_label",
+            "depth"
+          ],
+          "localsplusnames": [
+            "self",
+            "exception_entries",
+            "file",
+            "entry",
+            "lasti",
+            "start",
+            "end",
+            "target"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "print_exception_table",
+          "qualname": "Formatter.print_exception_table",
+          "firstlineno": 544,
+          "linetable": {
+            "hex": "8000d80f138f7989798804df0b1cdc0c11d01223a824d50c2fdb192a9005d82429a74ba74ba04b9908b0529005d8181dd71829d118299005d8161b976f916f9003d8191ed7192bd1192b9006dc1015980398459837a025a803a075a845b026b018b812b845bf4bb94bb83dc801c825c817d01651d0585cd7105df30b001a2bf105000c1d"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        [
+          "file",
+          "label_width",
+          "lineno_width",
+          "offset_width",
+          "show_caches",
+          "show_positions"
+        ],
+        [
+          null,
+          0,
+          0,
+          0,
+          0,
+          false
+        ],
+        [
+          false
+        ]
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__init__",
+        "print_instruction",
+        "print_instruction_line",
+        "print_exception_table",
+        "__static_attributes__",
+        "__classdictcell__"
+      ],
+      "localsplusnames": [
+        "__classdict__"
+      ],
+      "localspluskinds": {
+        "hex": "40"
+      },
+      "filename": "dis.py",
+      "name": "Formatter",
+      "qualname": "Formatter",
+      "firstlineno": 440,
+      "linetable": {
+        "hex": "f887008000f10413052dd8454af50313052df42a10051ff2243d0539f77e0109055e01f00009055e01"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "Formatter",
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 2,
+      "flags": 0,
+      "code": {
+        "hex": "610080005d007401520074025201740316006f005208520317006c017404520417007405520517007406520617007407520774085600740952022300"
+      },
+      "consts": [
+        "ArgResolver",
+        556,
+        null,
+        {
+          "type": "code",
+          "argcount": 5,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 2,
+          "flags": 134217731,
+          "code": {
+            "hex": "800057106e00000000000000000057206e01000000000000000057306e02000000000000000054043b012700000000000000670300001c001f002f0056006e03000000000000000052002300"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "co_consts",
+            "names",
+            "varname_from_oparg",
+            "labels_map"
+          ],
+          "localsplusnames": [
+            "self",
+            "co_consts",
+            "names",
+            "varname_from_oparg",
+            "labels_map"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020"
+          },
+          "filename": "dis.py",
+          "name": "__init__",
+          "qualname": "ArgResolver.__init__",
+          "firstlineno": 557,
+          "linetable": {
+            "hex": "8000d819228c0ed8151a8c0ad82234d4081fd81a24d71a2ad01a2aa80288048e0f"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 4,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 4,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005c01000000000000000056013401000000000000700456045c02000000000000000039000000640a00001c0056025e022c0500000000000000000000230056045c04000000000000000039000000645600001c005c070000000000000000560434010000000000002700000000000000640400001c00560229004d015402700556035e022c000000000000000000000056055e022c05000000000000000000002c000000000000000000000070065c0900000000000000005c0a000000000000000056042c1a000000000000000000003401000000000000700756065e0256072c05000000000000000000002c0d0000000000000000000070065606230052012300"
+          },
+          "consts": [
+            2,
+            null
+          ],
+          "names": [
+            "_deoptop",
+            "hasjabs",
+            "hasjrel",
+            "_is_backward_jump",
+            "_get_cache_size",
+            "_all_opname"
+          ],
+          "localsplusnames": [
+            "self",
+            "op",
+            "arg",
+            "offset",
+            "deop",
+            "signed_arg",
+            "argval",
+            "caches"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "offset_from_jump_arg",
+          "qualname": "ArgResolver.offset_from_jump_arg",
+          "firstlineno": 563,
+          "linetable": {
+            "hex": "8000dc0f1798028b7c8804d80b0f94378c3fd8131698119537884ed80d1194578c5fdc2132b034d72138d2213898239914b863884ad8151b9861955aa02aa851a52cd5152e8846dc1524a45bb014d52536d315378846d80c1290619826956ad50c208846d81319884dd90f13"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 2,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 4,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005600500000000000000000000000000000000000000050030000000000000000000000000000000000005601520034020000000000002300"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "labels_map",
+            "get"
+          ],
+          "localsplusnames": [
+            "self",
+            "offset"
+          ],
+          "localspluskinds": {
+            "hex": "2020"
+          },
+          "filename": "dis.py",
+          "name": "get_label_for_offset",
+          "qualname": "ArgResolver.get_label_for_offset",
+          "firstlineno": 575,
+          "linetable": {
+            "hex": "8000d80f138f7f897fd70f22d10f22a036a834d30f30d00830"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 4,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 6,
+          "flags": 134217731,
+          "code": {
+            "hex": "6102800056005000000000000000000000000000000000000000660300001c0052004d15560050000000000000000000000000000000000000005002000000000000000000000000000000000000700452007005520170065c05000000000000000056013401000000000000700753024503658a00001c005302700556075c06000000000000000039000000641d00001c005c090000000000000000560753025600500a000000000000000000000000000000000000340300000000000077020000725657563302230056075c0c00000000000000003900000064d000001c0056075c0e000000000000000038580000643500001c005c11000000000000000053025e022c02000000000000000000005604340200000000000077020000725653025e012c01000000000000000000002700000000000000640e00001c0056062700000000000000640600001c0056060c0052023202700657563302230056075c12000000000000000038580000643500001c005c11000000000000000053025e022c02000000000000000000005604340200000000000077020000725653025e012c01000000000000000000002700000000000000640e00001c0056062700000000000000640600001c0056060c0052033202700657563302230056075c14000000000000000038580000643500001c005c11000000000000000053025e042c02000000000000000000005604340200000000000077020000725653025e012c01000000000000000000002700000000000000640e00001c0056062700000000000000640600001c0056060c005203320270065756330223005c1100000000000000005302560434020000000000007702000072561b0057563302230056075c16000000000000000039000000670c00001c0056075c18000000000000000039000000644400001c005600501b000000000000000000000000000000000000560153025603340300000000000070055600501d0000000000000000000000000000000000005605340100000000000070085608660300001c005100680156075c1e000000000000000038580000640300001c0052044d015205700956090c00520656080c003203700657563302230056075c2000000000000000005c2200000000000000005c2400000000000000005c260000000000000000330439000000645700001c0053025e042c0900000000000000000000700a53025e0f2c0100000000000000000000700b5c11000000000000000057a0502800000000000000000000000000000000000034020000000000007702000072cd5c11000000000000000057b0502800000000000000000000000000000000000034020000000000007702000072ef560d52072c0000000000000000000000560f2c0000000000000000000000700657ce3302700557563302230056075c2a000000000000000039000000670c00001c0056075c2c000000000000000039000000641c00001c005c110000000000000000530256005028000000000000000000000000000000000000340200000000000077020000725657563302230056075c2e000000000000000039000000642f00001c005c30000000000000000053025e052c09000000000000000000002c1a0000000000000000000070055405700653025e102c01000000000000000000002700000000000000640700001c00520856060c0052093203700657563302230056075c32000000000000000038580000642600001c0052005c3400000000000000005c3600000000000000005c380000000000000000330453022c1a000000000000000000007005520f53022c1a00000000000000000000700657563302230056075c3a000000000000000038580000642c00001c005207503d00000000000000000000000000000000000056023301520a17006c085c3f00000000000000005c4000000000000000003401000000000000100034000000000000003401000000000000700657563302230056075c42000000000000000038580000641400001c005c44000000000000000053022c1a00000000000000000000770200007010700657563302230056075c46000000000000000038580000641100001c005c48000000000000000053022c1a00000000000000000000700657563302230056075c4a000000000000000038580000641100001c005c4c000000000000000053022c1a00000000000000000000700657563302230056075c4e000000000000000038580000644200001c005c50000000000000000053022c1a0000000000000000000070115c53000000000000000056115c54000000000000000034020000000000002700000000000000641000001c005611505600000000000000000000000000000000000070065756330223005c3700000000000000005611340100000000000070061b0057563302230056075c58000000000000000038580000641100001c005c5a000000000000000053022c1a00000000000000000000700657563302230056075c5c000000000000000038580000641000001c0056052700000000000000640300001c00520b4d01520c700657563302230056075c5e000000000000000038580000640d00001c0056052700000000000000640300001c00520d4d01520e7006575633022300"
+          },
+          "consts": [
+            null,
+            "",
+            " + NULL",
+            " + NULL|self",
+            "from",
+            "to",
+            " L",
+            ", ",
+            "bool(",
+            ")",
+            {
+              "type": "code",
+              "argcount": 1,
+              "posonlyargcount": 0,
+              "kwonlyargcount": 0,
+              "stacksize": 4,
+              "flags": 51,
+              "code": {
+                "hex": "3c0122001f00800054004621000077020000721253035e0156012c03000000000000000000002c01000000000000000000002700000000000000670300001c004b1d00005602780080051f004b23000009001e005201230035036901"
+              },
+              "consts": [
+                1,
+                null
+              ],
+              "names": [],
+              "localsplusnames": [
+                ".0",
+                "i",
+                "s",
+                "arg"
+              ],
+              "localspluskinds": {
+                "hex": "20202080"
+              },
+              "filename": "dis.py",
+              "name": "<genexpr>",
+              "qualname": "ArgResolver.get_argval_argrepr.<locals>.<genexpr>",
+              "firstlineno": 630,
+              "linetable": {
+                "hex": "f8e9008000f000012435d13250a924a821d8272aa861b011ad64a77ca17cf703002526a241d33250f9"
+              },
+              "exceptiontable": {
+                "hex": "831a2c01a20a2c01"
+              }
+            },
+            "is not",
+            "is",
+            "not in",
+            "in",
+            [
+              "",
+              "str",
+              "repr",
+              "ascii"
+            ]
+          ],
+          "names": [
+            "names",
+            "__getitem__",
+            "_deoptop",
+            "hasconst",
+            "_get_const_info",
+            "co_consts",
+            "hasname",
+            "LOAD_GLOBAL",
+            "_get_name_info",
+            "LOAD_ATTR",
+            "LOAD_SUPER_ATTR",
+            "hasjump",
+            "hasexc",
+            "offset_from_jump_arg",
+            "get_label_for_offset",
+            "END_ASYNC_FOR",
+            "LOAD_FAST_LOAD_FAST",
+            "LOAD_FAST_BORROW_LOAD_FAST_BORROW",
+            "STORE_FAST_LOAD_FAST",
+            "STORE_FAST_STORE_FAST",
+            "varname_from_oparg",
+            "haslocal",
+            "hasfree",
+            "hascompare",
+            "cmp_op",
+            "CONVERT_VALUE",
+            "str",
+            "repr",
+            "ascii",
+            "SET_FUNCTION_ATTRIBUTE",
+            "join",
+            "enumerate",
+            "FUNCTION_ATTR_FLAGS",
+            "BINARY_OP",
+            "_nb_ops",
+            "CALL_INTRINSIC_1",
+            "_intrinsic_1_descs",
+            "CALL_INTRINSIC_2",
+            "_intrinsic_2_descs",
+            "LOAD_COMMON_CONSTANT",
+            "_common_constants",
+            "isinstance",
+            "type",
+            "__name__",
+            "LOAD_SPECIAL",
+            "_special_method_names",
+            "IS_OP",
+            "CONTAINS_OP"
+          ],
+          "localsplusnames": [
+            "self",
+            "op",
+            "arg",
+            "offset",
+            "get_name",
+            "argval",
+            "argrepr",
+            "deop",
+            "lbl",
+            "preposition",
+            "arg1",
+            "arg2",
+            "val1",
+            "argrepr1",
+            "val2",
+            "argrepr2",
+            "_",
+            "obj"
+          ],
+          "localspluskinds": {
+            "hex": "202060202020202020202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "get_argval_argrepr",
+          "qualname": "ArgResolver.get_argval_argrepr",
+          "firstlineno": 578,
+          "linetable": {
+            "hex": "f88000d81b1f9f3a993ad21b2d9134b034b73ab13ad73349d133498808d811158806d812148807dc0f1798028b7c8804d80b0e8b3ff00a0016198846d80f139478d40f1fdc2231b024b803b854bf5eb95ed3224c910f9006f07801001016887fd0081ef077010012169c17941fd813179c3bd41326dc2634b053b821b556b858d32646914f9046d8181b98619f079c07a757d8252ca049a857d022359807f06e01001016887fd0081ef06d0100161a9c59d41526dc2634b053b821b556b858d32646914f9046d8181b98619f079c07a757d8252ca049a85cd0223a9807f06601001016887fd0081ef0650100161a9c5fd4152cdc2634b053b821b556b858d32646914f9046d8181b98619f079c07a757d8252ca049a85cd0223a9807f05e01001016887fd0081ef45b01002735b053b828d32643914f90469847f05a01001016887fd0081ef059010012169c17941fa044ac46a44ed8191dd71932d11932b032b073b846d319439006d8161ad7162fd1162fb006d316379003d8171a927fd01026907fd8282cb40dd4283d9966c034900bd81d28984da812a843a835d01a319007f04e01001016887fd0081ef04d01001216d41a2dd42f50d45266d4687dd0197ed4117ed8171a986195789004d8171a985295789004dc212fb004d7364dd1364dd3214e910e9004dc212fb004d7364dd1364dd3214e910e9004d81a22a0549d2fa848d51a349007d8191d981a9006f04001001016887fd0081ef03f0012169c18d41121a054ac57a45fdc2230b013b064d7364dd1364dd3224e910f9006f03c001016887fd0081ef03b0012169c1ad41123dc191fa003a071a508d519299006d81a209007d81316981297389438d82025a067a059a861d01e309047f032001016887fd0081ef0310012169c1dd41126d81a1ea403a454ac35d01931b023d519369006d81a36b073d51a3b9007f02c001016887fd0081ef02b001216d4192fd4112fd81a1e9f299929f400012435b429d43c4fd43250f300012435f300011b359007f028001016887fd0081ef0250012169c19d41122dc1d24a0539d5c910a90019037f022001016887fd0081ef021001216d41929d41129dc1a2ca853d51a319007f01e001016887fd0081ef01d001216d41929d41129dc1a2ca853d51a319007f01a001016887fd0081ef019001216d4192dd4112ddc1627a803d5162c9003dc131d9863a434d71328d21328d81e219f6c996c9047f012001016887fd0081ef40f001f23a0339b699147f00e001016887fd0081ef00d0012169c1cd41125dc1a2fb003d51a349007f00a001016887fd0081ef0090012169c15941ddf262c9928b0249007f006001016887fd0081ef0050012169c1bd41124df262c9928b0249007d80f15887fd0081e"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        [
+          "co_consts",
+          "labels_map",
+          "names",
+          "varname_from_oparg"
+        ],
+        [
+          null,
+          null,
+          null,
+          null
+        ]
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__init__",
+        "offset_from_jump_arg",
+        "get_label_for_offset",
+        "get_argval_argrepr",
+        "__static_attributes__",
+        "__classdictcell__"
+      ],
+      "localsplusnames": [
+        "__classdict__"
+      ],
+      "localspluskinds": {
+        "hex": "40"
+      },
+      "filename": "dis.py",
+      "name": "ArgResolver",
+      "qualname": "ArgResolver",
+      "firstlineno": 556,
+      "linetable": {
+        "hex": "f887008000f40204052bf20c0a0514f218010531f7064801051ff0004801051f"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "ArgResolver",
+    "first_line",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 3,
+      "stacksize": 9,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005600340100000000000070045c0300000000000000005c05000000000000000056043401000000000000340100000000000070055601651400001c00571450060000000000000000000000000000000000002c0a0000000000000000000070064d025e0070065604500800000000000000000000000000000000000070075c0b00000000000000005604500c0000000000000000000000000000000000005604500e000000000000000000000000000000000000560450100000000000000000000000000000000000005c130000000000000000560734010000000000005201370400000000000070085c1500000000000000005c170000000000000000574334020000000000005605560656045019000000000000000000000000000000000000340000000000000056075608520237060000000000002300"
+      },
+      "consts": [
+        "Iterator for the opcodes in methods, functions or code\n\nGenerates a series of Instruction named tuples giving the details of\neach operations in the supplied code.\n\nIf *first_line* is not None, it indicates the line number that should\nbe reported for the first source line in the disassembled code.\nOtherwise, the source line information (if any) is taken directly from\nthe disassembled code object.\n",
+        [
+          "co_consts",
+          "names",
+          "varname_from_oparg",
+          "labels_map"
+        ],
+        [
+          "linestarts",
+          "line_offset",
+          "co_positions",
+          "original_code",
+          "arg_resolver"
+        ]
+      ],
+      "names": [
+        "_get_code_object",
+        "dict",
+        "findlinestarts",
+        "co_firstlineno",
+        "co_code",
+        "ArgResolver",
+        "co_consts",
+        "co_names",
+        "_varname_from_oparg",
+        "_make_labels_map",
+        "_get_instructions_bytes",
+        "_get_code_array",
+        "co_positions"
+      ],
+      "localsplusnames": [
+        "x",
+        "first_line",
+        "show_caches",
+        "adaptive",
+        "co",
+        "linestarts",
+        "line_offset",
+        "original_code",
+        "arg_resolver"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "get_instructions",
+      "qualname": "get_instructions",
+      "firstlineno": 652,
+      "linetable": {
+        "hex": "8000f416000a1a9821d3091c8042dc1115946ea052d31628d31129804ad80711d2071dd81620d72334d12334d51634890be01617880be01416974a914a804ddc131ea812af1ca91cd82527a75ba15bd83234d73248d13248dc2a3ab83dd32a49f40703144b01804cf408000c23a43fb032d32340d82e38d82f3ad83032b70fb10fd33041d8313ed8303cf40b050c3ef00005053e"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 3,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 2,
+      "flags": 67108867,
+      "code": {
+        "hex": "800056005c00000000000000000039000000670e00001c0056005c02000000000000000038580000670300001c005100680156005c02000000000000000038580000640300001c00560123005c04000000000000000070035602650900001c0057212c1a00000000000000000000700356032300"
+      },
+      "consts": [
+        "Helper to get the value of the const in a hasconst op.\n\nReturns the dereferenced constant if this is possible.\nOtherwise (if it is a LOAD_CONST and co_consts is not\nprovided) returns the dis.UNKNOWN sentinel.\n"
+      ],
+      "names": [
+        "hasconst",
+        "LOAD_SMALL_INT",
+        "UNKNOWN"
+      ],
+      "localsplusnames": [
+        "op",
+        "arg",
+        "co_consts",
+        "argval"
+      ],
+      "localspluskinds": {
+        "hex": "20202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_const_value",
+      "qualname": "_get_const_value",
+      "firstlineno": 682,
+      "linetable": {
+        "hex": "8000f00e000c0e94188c3e9852a43ed41d31d00431d00b31e007098c5ed4071bd80f12880adc0d148046d80710d2071cd8111a951e8806d80b11804d"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 3,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 5,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c010000000000000000570156023403000000000000700356035c0200000000000000004a01640c00001c005c050000000000000000560334010000000000004d0152017004573433022300"
+      },
+      "consts": [
+        "Helper to get optional details about const references\n\nReturns the dereferenced constant and its repr if the value\ncan be calculated.\nOtherwise returns the sentinel value dis.UNKNOWN for the value\nand an empty string for its repr.\n",
+        ""
+      ],
+      "names": [
+        "_get_const_value",
+        "UNKNOWN",
+        "repr"
+      ],
+      "localsplusnames": [
+        "op",
+        "arg",
+        "co_consts",
+        "argval",
+        "argrepr"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_const_info",
+      "qualname": "_get_const_info",
+      "firstlineno": 698,
+      "linetable": {
+        "hex": "8000f410000e1e9862a079d30d318046d81e24ac47d31e338c6490368c6cb8128047d80b11883fd0041a"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 2,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 5,
+      "flags": 67108875,
+      "code": {
+        "hex": "80005601650d00001c0056012100560033012f0056024201040070035733330223005c000000000000000000520133022300"
+      },
+      "consts": [
+        "Helper to get optional details about named references\n\nReturns the dereferenced name as both value and repr if the name\nlist is defined.\nOtherwise returns the sentinel value dis.UNKNOWN for the value\nand an empty string for its repr.\n",
+        ""
+      ],
+      "names": [
+        "UNKNOWN"
+      ],
+      "localsplusnames": [
+        "name_index",
+        "get_name",
+        "extrainfo",
+        "argval"
+      ],
+      "localspluskinds": {
+        "hex": "20202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_name_info",
+      "qualname": "_get_name_info",
+      "firstlineno": 710,
+      "linetable": {
+        "hex": "8000f010000810d2071bd91119982ad11132a809d111328806d80f15887ed0081de40f169802887bd0081a"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 3,
+      "flags": 3,
+      "code": {
+        "hex": "80005c01000000000000000056003401000000000000700156015e3f2c0100000000000000000000700256015e402c01000000000000000000002700000000000000642600001c0056025e062c100000000000000000000070025c01000000000000000056003401000000000000700157215e3f2c01000000000000000000002c140000000000000000000070024b34000056022300"
+      },
+      "consts": [
+        63
+      ],
+      "names": [
+        "next"
+      ],
+      "localsplusnames": [
+        "iterator",
+        "b",
+        "val"
+      ],
+      "localspluskinds": {
+        "hex": "202020"
+      },
+      "filename": "dis.py",
+      "name": "_parse_varint",
+      "qualname": "_parse_varint",
+      "firstlineno": 724,
+      "linetable": {
+        "hex": "8000dc080c88588b0e8041d80a0b88628d268043d80a0b88428f248c24d8080b90018d098803dc0c1090188b4e8801d8080b90128d748d0b8a03d80b0e804a"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 9,
+      "flags": 3,
+      "code": {
+        "hex": "80005c01000000000000000056005002000000000000000000000000000000000000340100000000000070012e0070021b001b005c050000000000000000560134010000000000005e022c050000000000000000000070035c050000000000000000560134010000000000005e022c0500000000000000000000700457342c000000000000000000000070055c050000000000000000560134010000000000005e022c050000000000000000000070065c05000000000000000056013401000000000000700756075e012c090000000000000000000070085c07000000000000000056075e012c010000000000000000000034010000000000007009560250090000000000000000000000000000000000005c0b0000000000000000573557685609340500000000000034010000000000001f004b83000020005c0c00000000000000000600640600001c001f00540275021d00230069003b031d006901"
+      },
+      "consts": [
+        true
+      ],
+      "names": [
+        "iter",
+        "co_exceptiontable",
+        "_parse_varint",
+        "bool",
+        "append",
+        "_ExceptionTableEntry",
+        "StopIteration"
+      ],
+      "localsplusnames": [
+        "code",
+        "iterator",
+        "entries",
+        "start",
+        "length",
+        "end",
+        "target",
+        "dl",
+        "depth",
+        "lasti"
+      ],
+      "localspluskinds": {
+        "hex": "20202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_parse_exception_table",
+      "qualname": "_parse_exception_table",
+      "firstlineno": 733,
+      "linetable": {
+        "hex": "8000dc0f139044d7142ad1142ad30f2b8048d80e108047f0020b0517d80e12dc1421a028d3142ba841d5142d8845dc1522a038d3152ca851d5152e8846d81217952e8843dc1522a038d3152ca851d5152e8846dc111e9878d311288842d81416982195478845dc1418981298419d14934a8845d80c138f4e894ed41b2fb005b846c835d31b51d60c52f8dc0b18f400010517d80f168a0ef003010517fa"
+      },
+      "exceptiontable": {
+        "hex": "994203421c00c21c0d422c03c22b01422c03"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 2,
+      "flags": 3,
+      "code": {
+        "hex": "80005c00000000000000000056002c1a000000000000000000005201390000002300"
+      },
+      "consts": [
+        "JUMP_BACKWARD",
+        [
+          "JUMP_BACKWARD",
+          "JUMP_BACKWARD_NO_INTERRUPT",
+          "END_ASYNC_FOR"
+        ]
+      ],
+      "names": [
+        "opname"
+      ],
+      "localsplusnames": [
+        "op"
+      ],
+      "localspluskinds": {
+        "hex": "20"
+      },
+      "filename": "dis.py",
+      "name": "_is_backward_jump",
+      "qualname": "_is_backward_jump",
+      "firstlineno": 749,
+      "linetable": {
+        "hex": "8000dc0b1190228d3af000021a2bf100020c2bf00002052b"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 6,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 15,
+      "flags": 67108899,
+      "code": {
+        "hex": "22001f00800054043b012700000000000000670300001c001f005400700454033b012700000000000000670c00001c001f005c0100000000000000005203340100000000000070035201700652027007520270085c03000000000000000056043401000000000000100045014672000077040000729a72bc5601652400001c00579139000000700656062700000000000000640900001c0057192c1a0000000000000000000070075607650a00001c0057722c000000000000000000000070084d02520270085c0500000000000000005c07000000000000000056035203340200000000000021000400700d5c090000000000000000560b3401000000000000700e57092c1a00000000000000000000700b56052700000000000000641700001c005605500b00000000000000000000000000000000000057bc5609340300000000000077020000700f70104d0d540c5c0d0000000000000000560c34010000000000007010700f5c0f00000000000000005c100000000000000000560e2c1a00000000000000000000340100000000000070115c130000000000000000561134010000000000001000460f000070125c0700000000000000005603520334020000000000001f004b11000009001e0056112700000000000000647b00001c002e007013540970145c1400000000000000005c160000000000000000560e2c1a000000000000000000002c1a00000000000000000000501900000000000000000000000000000000000034000000000000001000464b00007702000070157016560056145e022c000000000000000000000056145e022c00000000000000000000005e0256162c05000000000000000000002c000000000000000000000001007017561456165e022c05000000000000000000002c0d0000000000000000000070145613501b000000000000000000000000000000000000561556165617330334010000000000001f004b4d000009001e004d025202701356052700000000000000641200001c005605501d000000000000000000000000000000000000560934010000000000004d01520270185c1f00000000000000005c100000000000000000560b2c1a0000000000000000000057bc560f5610579a57685618560d5613340c000000000000780080051f0045014b75000009001e005202230035036901"
+      },
+      "consts": [
+        "Iterate over the instructions in a bytecode string.\n\nGenerates a sequence of Instruction namedtuples giving the details of each\nopcode.\n\n",
+        false,
+        null,
+        []
+      ],
+      "names": [
+        "iter",
+        "_unpack_opargs",
+        "Positions",
+        "next",
+        "_deoptop",
+        "get_argval_argrepr",
+        "repr",
+        "_get_cache_size",
+        "_all_opname",
+        "range",
+        "_cache_format",
+        "opname",
+        "items",
+        "append",
+        "get_label_for_offset",
+        "Instruction"
+      ],
+      "localsplusnames": [
+        "code",
+        "linestarts",
+        "line_offset",
+        "co_positions",
+        "original_code",
+        "arg_resolver",
+        "starts_line",
+        "local_line_number",
+        "line_number",
+        "offset",
+        "start_offset",
+        "op",
+        "arg",
+        "positions",
+        "deop",
+        "argval",
+        "argrepr",
+        "caches",
+        "_",
+        "cache_info",
+        "cache_offset",
+        "name",
+        "size",
+        "data",
+        "label"
+      ],
+      "localspluskinds": {
+        "hex": "20202020202020202020202020202020202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_instructions_bytes",
+      "qualname": "_get_instructions_bytes",
+      "firstlineno": 754,
+      "linetable": {
+        "hex": "e9008000f016001522d71429d01429a054804dd8131fd7132bd0132ba434a802a338804ce01217804bd8181cd00415d81216804bdc2937b80dd72946d1082588069862d80b15d20b21d81a20d11a2e884bdf0f1ad8242ed52436d01021d80f20d20f2cd81e2fd51e3d910be01e22900bdc141d9c74a04cb022d31f35d114368809dc0f1798028b7c8804d80d118d5c8802e70b17d81e2ad71e3dd11e3db862c076d31e4e894f88469147e01e21a434a803a33990478846e41120a41ba854d52132d311338806e411169076961d8841dc0c10901c9872d60c22f10300121ff706000c12d8191b884ad81b21884cdc1e2bac46b034ad4cd51e39d71e3fd11e3fd61e41910a90049064d8171b984ca831d51c2ca86cb851d52e3ec011c054c518d52e49d0174a9004d8101ca004a071a508d51028900cd8101ad71021d11021a034a814a874d02234d61035f207001f4201f00a001a1e884ae73d49900cd71031d11031b026d41039c8748805dc0e199c2ba0629d2fa832b046b847d81a20b00bd81a1fa019a84af305020f38f500020938f34501002a4701f9"
+      },
+      "exceptiontable": {
+        "hex": "8215462e01984317462e01c3304203462e01c5343a462e01"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 2,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 5,
+      "stacksize": 13,
+      "flags": 67108867,
+      "code": {
+        "hex": "80005c0100000000000000005c03000000000000000056003401000000000000340100000000000070075c05000000000000000056003401000000000000700856062700000000000000640d00001c005c0700000000000000005600340100000000000070094d0b5c0900000000000000005607340100000000000070095c0b00000000000000005600500c000000000000000000000000000000000000560852013702000000000000700a5e045c0f00000000000000005c1100000000000000005c0f0000000000000000560a3401000000000000340100000000000034010000000000002c0000000000000000000000700b5c1300000000000000005402540956052700000000000000643900001c005c0f00000000000000005c1100000000000000005c1500000000000000005c0f00000000000000005600500c00000000000000000000000000000000000034010000000000005e022c0a0000000000000000000052023402000000000000340100000000000034010000000000004d015e00560b5603560652033706000000000000700c5c170000000000000000560050180000000000000000000000000000000000005600501a0000000000000000000000000000000000005600501c000000000000000000000000000000000000560a52043704000000000000700d5c1f00000000000000005c2100000000000000005704340200000000000057175780502300000000000000000000000000000000000034000000000000005600500c00000000000000000000000000000000000057dc520537080000000000001f0052062300"
+      },
+      "consts": [
+        "Disassemble a code object.",
+        [
+          "exception_entries"
+        ],
+        9999,
+        [
+          "file",
+          "lineno_width",
+          "offset_width",
+          "label_width",
+          "show_caches",
+          "show_positions"
+        ],
+        [
+          "co_consts",
+          "names",
+          "varname_from_oparg",
+          "labels_map"
+        ],
+        [
+          "exception_entries",
+          "co_positions",
+          "original_code",
+          "arg_resolver",
+          "formatter"
+        ],
+        null
+      ],
+      "names": [
+        "dict",
+        "findlinestarts",
+        "_parse_exception_table",
+        "_get_positions_width",
+        "_get_lineno_width",
+        "_make_labels_map",
+        "co_code",
+        "len",
+        "str",
+        "Formatter",
+        "max",
+        "ArgResolver",
+        "co_consts",
+        "co_names",
+        "_varname_from_oparg",
+        "_disassemble_bytes",
+        "_get_code_array",
+        "co_positions"
+      ],
+      "localsplusnames": [
+        "co",
+        "lasti",
+        "file",
+        "show_caches",
+        "adaptive",
+        "show_offsets",
+        "show_positions",
+        "linestarts",
+        "exception_entries",
+        "lineno_width",
+        "labels_map",
+        "label_width",
+        "formatter",
+        "arg_resolver"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "disassemble",
+      "qualname": "disassemble",
+      "firstlineno": 810,
+      "linetable": {
+        "hex": "8000f406001216946ea052d31628d31129804adc182ea872d31832d00415df0715dc172ba842d3172f890ce41728a81ad31734880cdc1121a022a72aa12ad04051d41152804ad8121394639c239c63a02a9b6fd31a2ed3162fd5122f804bdc10199874d82733df535fa473ac33ac73b433b072b77ab17ab33fc051d53346c804d32f4dd32b4ed4274fd06566d82631d82631d82937f40b0511398049f40c00141fa812af1ca91cd82527a75ba15bd83234d73248d13248d82a34f407031436804cf408000517947fa072d31734b065d8293acf1fc91fd3495ad82527a75aa15ab86cf70502056101"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 6,
+      "stacksize": 11,
+      "flags": 3,
+      "code": {
+        "hex": "80005c010000000000000000570157345756520037060000000000001f005602650800001c0056025e0038940000646400001c005602650a00001c0056025e012c0a0000000000000000000070025600500200000000000000000000000000000000000010004644000070075c0500000000000000005607520234020000000000002700000000000000670300001c004b1700005c0700000000000000005601520337010000000000001f005c070000000000000000520456073a020c00520532035601520337020000000000001f005c0900000000000000005771572357455606520637070000000000001f004b46000009001e005201230052012300"
+      },
+      "consts": [
+        [
+          "file",
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ],
+        null,
+        "co_code",
+        [
+          "file"
+        ],
+        "Disassembly of ",
+        ":",
+        [
+          "file",
+          "depth",
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ]
+      ],
+      "names": [
+        "disassemble",
+        "co_consts",
+        "hasattr",
+        "print",
+        "_disassemble_recursive"
+      ],
+      "localsplusnames": [
+        "co",
+        "file",
+        "depth",
+        "show_caches",
+        "adaptive",
+        "show_offsets",
+        "show_positions",
+        "x"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_disassemble_recursive",
+      "qualname": "_disassemble_recursive",
+      "firstlineno": 835,
+      "linetable": {
+        "hex": "8000dc040f9002a83bd05864f50000054502d8070c827d9805a0019c09d80b10d20b1cd81419984195498845d81113971c941c8841dc0f1690719829d70f24d40f24dc10159834d51020dd1015ab61d01631b804d5103ddc1026d81415a805d81d25d0515ff705031112f30900121ef107001922"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 2,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 7,
+      "flags": 3,
+      "code": {
+        "hex": "80005c0100000000000000005c03000000000000000056003401000000000000340100000000000070025c01000000000000000056023401000000000000700356011000463b000077050000724570061f00700756035005000000000000000000000000000000000000560434010000000000001f0056035005000000000000000000000000000000000000560534010000000000001f0056035005000000000000000000000000000000000000560634010000000000001f004b3d000009001e005c0700000000000000005603340100000000000070035c0900000000000000005c07000000000000000056033401000000000000340100000000000010005508550975032f007502460e000077020000728957985e012c000000000000000000000062024b10000009001e00700a700870095601100046480000700b57ab500a0000000000000000000000000000000000002c1a00000000000000000000560b6e06000000000000000057ab500e0000000000000000000000000000000000002c1a00000000000000000000560b6e08000000000000000057ab50120000000000000000000000000000000000002c1a00000000000000000000560b6e0a00000000000000004b4a000009001e00560a230075021f007503700970086900"
+      },
+      "consts": [
+        1
+      ],
+      "names": [
+        "set",
+        "findlabels",
+        "add",
+        "sorted",
+        "enumerate",
+        "start",
+        "start_label",
+        "end",
+        "end_label",
+        "target",
+        "target_label"
+      ],
+      "localsplusnames": [
+        "original_code",
+        "exception_entries",
+        "jump_targets",
+        "labels",
+        "start",
+        "end",
+        "target",
+        "_",
+        "i",
+        "offset",
+        "labels_map",
+        "e"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_make_labels_map",
+      "qualname": "_make_labels_map",
+      "firstlineno": 850,
+      "linetable": {
+        "hex": "8000dc1316947aa02dd31730d31331804cdc0d10901cd30d1e8046db2435d108208805904698419871d8080e8f0a890a9035d40819d8080e8f0a890a90338c0fd8080e8f0a890a9036d6081af107002536f408000e1490468b5e8046dc313abc36c026bb3ed4314ad4114bd1314aa12ba031902698419d23922bd1314a804ad1114bdb0d1e8801d81822a737a137d5182b88018c0dd81620a715a115d5162788018c0bd81923a748a148d5192d88018e0ef107000e1ff008000c16d00415f9f30b00124c01"
+      },
+      "exceptiontable": {
+        "hex": "c20314432a06"
+      }
+    },
+    "  --",
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 8,
+      "flags": 3,
+      "code": {
+        "hex": "80005600660300001c005e0023005c0100000000000000005c0300000000000000005200560050050000000000000000000000000000000000003400000000000000340200000000000052025201370200000000000070015601520238580000640300001c005e0023005c0100000000000000005e035c0700000000000000005c0900000000000000005601340100000000000034010000000000003402000000000000700256025c0700000000000000005c0a0000000000000000340100000000000038120000642500001c00520056005005000000000000000000000000000000000000340000000000000039000000641000001c005c0700000000000000005c0a00000000000000003401000000000000700256022300"
+      },
+      "consts": [
+        null,
+        [
+          "default"
+        ],
+        -1
+      ],
+      "names": [
+        "max",
+        "filter",
+        "values",
+        "len",
+        "str",
+        "_NO_LINENO"
+      ],
+      "localsplusnames": [
+        "linestarts",
+        "maxlineno",
+        "lineno_width"
+      ],
+      "localspluskinds": {
+        "hex": "202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_lineno_width",
+      "qualname": "_get_lineno_width",
+      "firstlineno": 867,
+      "linetable": {
+        "hex": "8000d80711d20719d90f10dc101394469834a01ad72132d12132d32134d31435b872d410428049d807109042847fe10f10dc131690719c239c63a0299b6ed31a2dd3132e804cd8071394639c2a936fd40725a824b02ad73243d13243d33245d42a45dc171a9c3a937f880cd80b17d00417"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 3,
+      "code": {
+        "hex": "8000520070015e0070025600500100000000000000000000000000000000000034000000000000001000465b0000700354015c0200000000000000003b0151044a00641c00001c001f0052011700560310003400000000000000460c00002700000000000000670300001c004b0b00001e0052024d1109001e0052004d0d21005201170056031000340000000000000034010000000000002c140000000000000000000070015c05000000000000000052031700560310003400000000000000340100000000000070045c0700000000000000005742340200000000000070024b5d000009001e0056012700000000000000642800001c005e015c0700000000000000005c0900000000000000005c0a000000000000000034010000000000005e0356022c000000000000000000000034020000000000002c000000000000000000000023005e002300"
+      },
+      "consts": [
+        false,
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 5,
+          "flags": 51,
+          "code": {
+            "hex": "22001f00800054004615000070015c01000000000000000056015c0200000000000000003402000000000000780080051f004b17000009001e005200230035036901"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "isinstance",
+            "int"
+          ],
+          "localsplusnames": [
+            ".0",
+            "p"
+          ],
+          "localspluskinds": {
+            "hex": "2020"
+          },
+          "filename": "dis.py",
+          "name": "<genexpr>",
+          "qualname": "_get_positions_width.<locals>.<genexpr>",
+          "firstlineno": 888,
+          "linetable": {
+            "hex": "e9008000d0183fb159b0019c1aa041a473d7192bd0192bb359f9"
+          },
+          "exceptiontable": {
+            "hex": "821d1f01"
+          }
+        },
+        true,
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 6,
+          "flags": 51,
+          "code": {
+            "hex": "22001f0080005400461e00007111660300001c005e014d135c0100000000000000005c030000000000000000560134010000000000003401000000000000780080051f004b20000009001e005200230035036901"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "len",
+            "str"
+          ],
+          "localsplusnames": [
+            ".0",
+            "p"
+          ],
+          "localspluskinds": {
+            "hex": "2020"
+          },
+          "filename": "dis.py",
+          "name": "<genexpr>",
+          "qualname": "_get_positions_width.<locals>.<genexpr>",
+          "firstlineno": 889,
+          "linetable": {
+            "hex": "e9008000d01347b959b8019a199141ac03ac43b001ab46ab0bd41433bb59f9"
+          },
+          "exceptiontable": {
+            "hex": "82262801"
+          }
+        }
+      ],
+      "names": [
+        "co_positions",
+        "any",
+        "sum",
+        "max",
+        "len",
+        "_NO_LINENO"
+      ],
+      "localsplusnames": [
+        "code",
+        "has_value",
+        "values_width",
+        "positions",
+        "width"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020"
+      },
+      "filename": "dis.py",
+      "name": "_get_positions_width",
+      "qualname": "_get_positions_width",
+      "firstlineno": 879,
+      "linetable": {
+        "hex": "8000f00c0011168049d81314804cd81519d71526d11526d615288809d8081197539353d1183fb159d3183f975397539253d1183fb159d3183fd3153fd5083f8809dc1013d11347b959d31347d310478805dc171a9835d3172f8a0cf107001629f708000811e00f10943394739c3a937fa801a84cd52838d31339d50f39d00839d90b0c"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    "line_offset",
+    "exception_entries",
+    "co_positions",
+    "original_code",
+    "arg_resolver",
+    "formatter",
+    {
+      "type": "code",
+      "argcount": 3,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 6,
+      "stacksize": 9,
+      "flags": 3,
+      "code": {
+        "hex": "80005608660300001c00510068015607660300001c00510068015c010000000000000000570256035605560656075201370600000000000070095c03000000000000000057945781520237040000000000001f0052002300"
+      },
+      "consts": [
+        null,
+        [
+          "linestarts",
+          "line_offset",
+          "co_positions",
+          "original_code",
+          "arg_resolver"
+        ],
+        [
+          "lasti"
+        ]
+      ],
+      "names": [
+        "_get_instructions_bytes",
+        "print_instructions"
+      ],
+      "localsplusnames": [
+        "code",
+        "lasti",
+        "linestarts",
+        "line_offset",
+        "exception_entries",
+        "co_positions",
+        "original_code",
+        "arg_resolver",
+        "formatter",
+        "instrs"
+      ],
+      "localspluskinds": {
+        "hex": "20202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_disassemble_bytes",
+      "qualname": "_disassemble_bytes",
+      "firstlineno": 896,
+      "linetable": {
+        "hex": "8000f00a000c15d20b20d00420d00b20d80b17d20b23d00423d00b23e40d24a054d83742d83844d83946d83844f409040e46018046f40c0005179076b029d70449"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 4,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 10,
+      "flags": 3,
+      "code": {
+        "hex": "80005600100046730000700456045000000000000000000000000000000000000000540375023b02382a00003b012700000000000000644500001c001f00560450000000000000000000000000000000000000005e025c0300000000000000005c0400000000000000005c0700000000000000005604500800000000000000000000000000000000000034010000000000002c1a0000000000000000000034010000000000002c05000000000000000000002c0000000000000000000000382a00004d0275021f0070055602500b000000000000000000000000000000000000574534020000000000001f004b75000009001e005602500d000000000000000000000000000000000000560134010000000000001f0052012300"
+      },
+      "consts": [
+        2,
+        null
+      ],
+      "names": [
+        "offset",
+        "_get_cache_size",
+        "_all_opname",
+        "_deoptop",
+        "opcode",
+        "print_instruction",
+        "print_exception_table"
+      ],
+      "localsplusnames": [
+        "instrs",
+        "exception_entries",
+        "formatter",
+        "lasti",
+        "instr",
+        "is_current_instr"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020"
+      },
+      "filename": "dis.py",
+      "name": "print_instructions",
+      "qualname": "print_instructions",
+      "firstlineno": 913,
+      "linetable": {
+        "hex": "8000db11178805e01b209f3c993ca835f700011c5701f400011c5701d80f148f7c897c9861a42fb42bbc68c075c77cc17cd33e54d53255d32256d51e56d50f56f403011c5701d00818e00811d70823d10823a045d6083cf109001218f00c00050ed70423d10423d02435d60436"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 67108875,
+      "code": {
+        "hex": "80005c0100000000000000005c03000000000000000056005201340200000000000033012f005601420104001f0052022300"
+      },
+      "consts": [
+        "Compile the source string, then disassemble the code object.",
+        "<dis>",
+        null
+      ],
+      "names": [
+        "_disassemble_recursive",
+        "_try_compile"
+      ],
+      "localsplusnames": [
+        "source",
+        "kwargs"
+      ],
+      "localspluskinds": {
+        "hex": "2020"
+      },
+      "filename": "dis.py",
+      "name": "_disassemble_str",
+      "qualname": "_disassemble_str",
+      "firstlineno": 922,
+      "linetable": {
+        "hex": "8000e4041a9c3ca806b007d31b38d10443b846d40443"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 35,
+      "code": {
+        "hex": "22001f0080005e0070015e0070025e0070035c0100000000000000005e005c030000000000000000560034010000000000005e023403000000000000100046cd0000700456032700000000000000640c00001c0056035e012c170000000000000000000070034b16000057042c1a0000000000000000000070055c0500000000000000005605340100000000000070065c0700000000000000005c08000000000000000056062c1a000000000000000000003401000000000000700356065c0a000000000000000039000000644d00001c0057045e012c00000000000000000000002c1a0000000000000000000056012c0700000000000000000000700756065c0c000000000000000038580000640a00001c0056075e082c03000000000000000000004d015e00700156015c0e000000000000000038bc0000641500001c0056015e025c0e00000000000000002c05000000000000000000002c170000000000000000000070014d04520170075e00700156065c0c000000000000000038580000641200001c0056025e012c0d000000000000000000007002574457573304780080051f004bb6000057425e022c05000000000000000000002c0a000000000000000000007008574857573304780080051f005e0070024bcf000009001e005201230035036901"
+      },
+      "consts": [
+        0,
+        null
+      ],
+      "names": [
+        "range",
+        "len",
+        "_deoptop",
+        "_get_cache_size",
+        "_all_opname",
+        "hasarg",
+        "EXTENDED_ARG",
+        "_INT_OVERFLOW"
+      ],
+      "localsplusnames": [
+        "code",
+        "extended_arg",
+        "extended_args_offset",
+        "caches",
+        "i",
+        "op",
+        "deop",
+        "arg",
+        "start_offset"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_unpack_opargs",
+      "qualname": "_unpack_opargs",
+      "firstlineno": 934,
+      "linetable": {
+        "hex": "e9008000d81314804cd81b1cd00418d80d0e8046dc0d129031946398249369a011d60d238801e70b11d80c1290618d4b8846d90c14d80d118d578802dc0f1798028b7c8804dc1120a41ba854d52132d311338806d80b0f94368c3ed81216981195739529986cd5122a8843d8292db41cd4293d9843a0319e48c031884cf00800101c9c7dd40f2cd8101ca001a44dd52031d51031900cf8e012168843d81b1c884cd80b0f943cd40b1fd80c20a041d50c25d00c20d813149812902fd40c21e01b1cb041d51f35d51b35884cd81314a042d0122cd20c2cd82324d20c20f333000e24f9"
+      },
+      "exceptiontable": {
+        "hex": "824330433201"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 6,
+      "flags": 67108867,
+      "code": {
+        "hex": "80002e0070015c0100000000000000005600340100000000000010004637000077040000722372455605660300001c004b0c00005c03000000000000000057455602340300000000000070065606660300001c004b1e0000576139010000670300001c004b26000056015005000000000000000000000000000000000000560634010000000000001f004b39000009001e0056012300"
+      },
+      "consts": [
+        "Detect all offsets in a byte code which are jump targets.\n\nReturn the list of offsets.\n\n"
+      ],
+      "names": [
+        "_unpack_opargs",
+        "_get_jump_target",
+        "append"
+      ],
+      "localsplusnames": [
+        "code",
+        "labels",
+        "offset",
+        "_",
+        "op",
+        "arg",
+        "label"
+      ],
+      "localspluskinds": {
+        "hex": "20202020202020"
+      },
+      "filename": "dis.py",
+      "name": "findlabels",
+      "qualname": "findlabels",
+      "firstlineno": 965,
+      "linetable": {
+        "hex": "8000f00c000e108046dc1e2ca854d61e32d1081a88069032d80b0e8c3fdc1424a052a866d314358845d80f148a7dd91018d80f14d60f22d81016970d910d9865d61024f10d001f33f00e000c12804d"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 4,
+      "flags": 67108899,
+      "code": {
+        "hex": "22001f00800052017001560050010000000000000000000000000000000000003400000000000000100046140000770300007223700457414a01670300001c004b0d00005404700157243302780080051f004b16000009001e005202230035036901"
+      },
+      "consts": [
+        "Find the offsets in a byte code which are start of lines in the source.\n\nGenerate pairs (offset, lineno)\nlineno will be an integer or None the offset does not have a source line.\n",
+        false,
+        null
+      ],
+      "names": [
+        "co_lines"
+      ],
+      "localsplusnames": [
+        "code",
+        "lastline",
+        "start",
+        "end",
+        "line"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020"
+      },
+      "filename": "dis.py",
+      "name": "findlinestarts",
+      "qualname": "findlinestarts",
+      "firstlineno": 981,
+      "linetable": {
+        "hex": "e9008000f00e0010158048d81c209f4d994d9e4fd1081888059044d80b0fd50b1fd8171b8848d81217902bd40c1df107001d2cf10800050bf9"
+      },
+      "exceptiontable": {
+        "hex": "821b2f01a20d2f01"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 9,
+      "flags": 67108899,
+      "code": {
+        "hex": "22001f0080005c00000000000000000052012c1a0000000000000000000070015600500200000000000000000000000000000000000070025600500400000000000000000000000000000000000070035c070000000000000000560050080000000000000000000000000000000000003401000000000000100055045505550675042e00750246170000770400001f007245700656055c0a000000000000000038770000670300001c004b140000575633024e024b19000009001e0070077005700470065c0d000000000000000056073401000000000000100046b30000770200007008770200007259575138580000670300001c004b10000056085e0238bc0000670300001c004b19000057785e012c0a000000000000000000002c1a00000000000000000000700a57785e022c0a000000000000000000002c1a00000000000000000000700b560a5e002c1a000000000000000000005c0e000000000000000039000000670300001c004b4b0000560b5e002c1a000000000000000000005c0e000000000000000039000000671500001c00560b5e002c1a000000000000000000005c10000000000000000038580000670300001c004b7100005c130000000000000000560b5e002c1a00000000000000000000560b5e012c1a0000000000000000000056023403000000000000700c5c130000000000000000560a5e002c1a00000000000000000000560a5e012c1a0000000000000000000056023403000000000000700d57392c1a0000000000000000000057cd3303780080051f004bb5000009001e005202230075021f007504700670057004690035036901"
+      },
+      "consts": [
+        "Find import statements in the code\n\nGenerate triplets (name, level, fromlist) where\nname is the imported module and level, fromlist are\nthe corresponding args to __import__.\n",
+        "IMPORT_NAME",
+        null
+      ],
+      "names": [
+        "opmap",
+        "co_consts",
+        "co_names",
+        "_unpack_opargs",
+        "co_code",
+        "EXTENDED_ARG",
+        "enumerate",
+        "hasconst",
+        "LOAD_SMALL_INT",
+        "_get_const_value"
+      ],
+      "localsplusnames": [
+        "co",
+        "IMPORT_NAME",
+        "consts",
+        "names",
+        "_",
+        "op",
+        "arg",
+        "opargs",
+        "i",
+        "oparg",
+        "from_op",
+        "level_op",
+        "level",
+        "fromlist"
+      ],
+      "localspluskinds": {
+        "hex": "2020202020202020202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_find_imports",
+      "qualname": "_find_imports",
+      "firstlineno": 995,
+      "linetable": {
+        "hex": "e9008000f40e001318980dd51226804be00d0f8f5c895c8046d80c0e8f4b894b8045dc2d3bb842bf4ab94ad42d47f500010e29d12d47994d98419871a063d815179c3cd11527f403000f1888728b69d12d478046f200010e29e41a23a046d61a2b890e8801893b8842d80b0dd60b1ca011a061a616d8161c98719d53956b8847d8171da0019d63957b8848d810179801950a9c68d61026d811199821951ba408d41128a848b051ad4bbc3ed62c49dc1828a818b021ad1bb068b871b56bc036d3184a9005dc1b2ba847b041ad4ab807c001bd0ac046d31b4b9008d8171c957ca055d01635d41035f311001b2cf9f405010e29f9"
+      },
+      "exceptiontable": {
+        "hex": "823f442d01c10111442608c11707442608c11e1a442d01c13d04442d01c2062d442d01c23821442d01c31e410f442d01"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 5,
+      "flags": 67108899,
+      "code": {
+        "hex": "22001f0080005c00000000000000000052012c1a000000000000000000005c00000000000000000052022c1a00000000000000000000300270015600500200000000000000000000000000000000000070025c050000000000000000560050060000000000000000000000000000000000003401000000000000100046190000770400001f0072347005574139000000670300001c004b0f000057252c1a00000000000000000000780080051f004b1b000009001e005203230035036901"
+      },
+      "consts": [
+        "Find names of variables which are written in the code\n\nGenerate sequence of strings\n",
+        "STORE_NAME",
+        "STORE_GLOBAL",
+        null
+      ],
+      "names": [
+        "opmap",
+        "co_names",
+        "_unpack_opargs",
+        "co_code"
+      ],
+      "localsplusnames": [
+        "co",
+        "STORE_OPS",
+        "names",
+        "_",
+        "op",
+        "arg"
+      ],
+      "localspluskinds": {
+        "hex": "202020202020"
+      },
+      "filename": "dis.py",
+      "name": "_find_store_names",
+      "qualname": "_find_store_names",
+      "firstlineno": 1018,
+      "linetable": {
+        "hex": "e9008000f40c00090e886cd5081bdc080d886ed5081df0050311068049f00a000d0f8f4b894b8045dc1927a802af0aa90ad61933890d880188319023d80b0d8e3fd81217952ad40c1cf305001a34f9"
+      },
+      "exceptiontable": {
+        "hex": "824106411d01c10d10411d01"
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 0,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 12,
+      "flags": 0,
+      "code": {
+        "hex": "610080005d007401520074025201740316006f00520274045203520452055204520652075208520752095207520a52072f06520b17006c027405520c17007406520d170074075d0852065207520852072f02520e17006c0234000000000000007409520f1700740a52101700740b5211740c5600740d52042300"
+      },
+      "consts": [
+        "Bytecode",
+        1034,
+        "The bytecode operations of a piece of code\n\nInstantiate this with a function, method, other compiled object, string of\ncode, or a code object (as returned by compile()).\n\nIterating over this yields the bytecode operations as Instruction instances.\n",
+        "first_line",
+        null,
+        "current_offset",
+        "show_caches",
+        false,
+        "adaptive",
+        "show_offsets",
+        "show_positions",
+        {
+          "type": "code",
+          "argcount": 2,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 6,
+          "stacksize": 5,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005c010000000000000000560134010000000000003b0156006e01000000000000000070085602661a00001c005608500400000000000000000000000000000000000056006e0300000000000000005e0056006e0400000000000000004d1d57206e030000000000000000572850040000000000000000000000000000000000002c0a0000000000000000000056006e0400000000000000005c0b00000000000000005c0d000000000000000056083401000000000000340100000000000056006e07000000000000000057106e08000000000000000057306e0900000000000000005c1500000000000000005608340100000000000056006e0b000000000000000057406e0c000000000000000057506e0d000000000000000057606e0e000000000000000057706e0f000000000000000052002300"
+          },
+          "consts": [
+            null
+          ],
+          "names": [
+            "_get_code_object",
+            "codeobj",
+            "co_firstlineno",
+            "first_line",
+            "_line_offset",
+            "dict",
+            "findlinestarts",
+            "_linestarts",
+            "_original_object",
+            "current_offset",
+            "_parse_exception_table",
+            "exception_entries",
+            "show_caches",
+            "adaptive",
+            "show_offsets",
+            "show_positions"
+          ],
+          "localsplusnames": [
+            "self",
+            "x",
+            "first_line",
+            "current_offset",
+            "show_caches",
+            "adaptive",
+            "show_offsets",
+            "show_positions",
+            "co"
+          ],
+          "localspluskinds": {
+            "hex": "202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "__init__",
+          "qualname": "Bytecode.__init__",
+          "firstlineno": 1042,
+          "linetable": {
+            "hex": "8000dc1c2ca851d31c2fd0082f88048c0c9072d80b15d20b1dd81e20d71e2fd11e2f88448c4fd820218844d50c1de01e288c4fd8202ad72d3ed12d3ed5203e8844d40c1ddc1b1fa40ea872d32032d31b338804d40818d82021d4081dd81e2cd4081bdc2137b802d3213b8804d4081ed81b26d40818d818208c0dd81c28d40819d81e2cd6081b"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 9,
+          "flags": 134217731,
+          "code": {
+            "hex": "80005600500000000000000000000000000000000000000070015601500200000000000000000000000000000000000070025c05000000000000000057205006000000000000000000000000000000000000340200000000000070035c0900000000000000005601500a0000000000000000000000000000000000005601500c0000000000000000000000000000000000005601500e00000000000000000000000000000000000056035200370400000000000070045c1100000000000000005c13000000000000000057105014000000000000000000000000000000000000340200000000000056005016000000000000000000000000000000000000560050180000000000000000000000000000000000005601501b000000000000000000000000000000000000340000000000000056025604520137060000000000002300"
+          },
+          "consts": [
+            [
+              "co_consts",
+              "names",
+              "varname_from_oparg",
+              "labels_map"
+            ],
+            [
+              "linestarts",
+              "line_offset",
+              "co_positions",
+              "original_code",
+              "arg_resolver"
+            ]
+          ],
+          "names": [
+            "codeobj",
+            "co_code",
+            "_make_labels_map",
+            "exception_entries",
+            "ArgResolver",
+            "co_consts",
+            "co_names",
+            "_varname_from_oparg",
+            "_get_instructions_bytes",
+            "_get_code_array",
+            "adaptive",
+            "_linestarts",
+            "_line_offset",
+            "co_positions"
+          ],
+          "localsplusnames": [
+            "self",
+            "co",
+            "original_code",
+            "labels_map",
+            "arg_resolver"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020"
+          },
+          "filename": "dis.py",
+          "name": "__iter__",
+          "qualname": "Bytecode.__iter__",
+          "firstlineno": 1059,
+          "linetable": {
+            "hex": "8000d80d118f5c895c8802d8181a9f0a990a880ddc1525a06dd7354bd1354bd3154c880adc1722a852af5ca95cd8292baf1ba91bd83638d7364cd1364cd82e38f40703183a880cf408001027a47fb072bf3db93dd32749d83236d73242d13242d83337d73344d13344d83436b74fb14fd33445d83542d83440f40b05104201f00005094201"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 4,
+          "flags": 134217731,
+          "code": {
+            "hex": "8000520050010000000000000000000000000000000000005600500200000000000000000000000000000000000050040000000000000000000000000000000000005600500600000000000000000000000000000000000034020000000000002300"
+          },
+          "consts": [
+            "{}({!r})"
+          ],
+          "names": [
+            "format",
+            "__class__",
+            "__name__",
+            "_original_object"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "__repr__",
+          "qualname": "Bytecode.__repr__",
+          "firstlineno": 1074,
+          "linetable": {
+            "hex": "8000d80f19d70f20d10f20a014a71ea11ed72138d12138d82125d72136d12136f303011038f000010938"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 2,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 2,
+          "stacksize": 7,
+          "flags": 201326595,
+          "code": {
+            "hex": "8000560150000000000000000000000000000000000000002700000000000000640f00001c005601500000000000000000000000000000000000000070014b20000056002100560150020000000000000000000000000000000000005004000000000000000000000000000000000000560150060000000000000000000000000000000000005723520137040000000000002300"
+          },
+          "consts": [
+            "Construct a Bytecode from the given traceback ",
+            [
+              "current_offset",
+              "show_caches",
+              "adaptive"
+            ]
+          ],
+          "names": [
+            "tb_next",
+            "tb_frame",
+            "f_code",
+            "tb_lasti"
+          ],
+          "localsplusnames": [
+            "cls",
+            "tb",
+            "show_caches",
+            "adaptive"
+          ],
+          "localspluskinds": {
+            "hex": "20202020"
+          },
+          "filename": "dis.py",
+          "name": "from_traceback",
+          "qualname": "Bytecode.from_traceback",
+          "firstlineno": 1078,
+          "linetable": {
+            "hex": "8000f006000f118f6a8f6a886ad81113971a911a8a42d90f12d80c0e8f4b894bd70c1ed10c1ea872af7ba97bc80bf40302100af00002090a"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 3,
+          "flags": 201326595,
+          "code": {
+            "hex": "80005c0100000000000000005600500200000000000000000000000000000000000034010000000000002300"
+          },
+          "consts": [
+            "Return formatted information about the code object."
+          ],
+          "names": [
+            "_format_code_info",
+            "codeobj"
+          ],
+          "localsplusnames": [
+            "self"
+          ],
+          "localspluskinds": {
+            "hex": "20"
+          },
+          "filename": "dis.py",
+          "name": "info",
+          "qualname": "Bytecode.info",
+          "firstlineno": 1087,
+          "linetable": {
+            "hex": "8000e40f20a014a71ca11cd30f2ed0082e"
+          },
+          "exceptiontable": {
+            "hex": ""
+          }
+        },
+        {
+          "type": "code",
+          "argcount": 1,
+          "posonlyargcount": 0,
+          "kwonlyargcount": 0,
+          "stacksize": 14,
+          "flags": 201326595,
+          "code": {
+            "hex": "800056005000000000000000000000000000000000000000700156005002000000000000000000000000000000000000650e00001c005600500200000000000000000000000000000000000070024d02520670025c0400000000000000005006000000000000000000000000000000000000210034000000000000003b015f01750275035f00340000000000000070035c0900000000000000005710500a000000000000000000000000000000000000340200000000000070045600500c0000000000000000000000000000000000002700000000000000642f00001c005c0f00000000000000005c1100000000000000005c1300000000000000005c0f0000000000000000560434010000000000005e022c0a0000000000000000000052023402000000000000340100000000000034010000000000004d015e007005560050140000000000000000000000000000000000002700000000000000640d00001c005c1700000000000000005601340100000000000070064d155c1900000000000000005600501a000000000000000000000000000000000000340100000000000070065c1d00000000000000005601501e00000000000000000000000000000000000056005020000000000000000000000000000000000000340200000000000070075e045c0f00000000000000005c1100000000000000005c0f000000000000000056073401000000000000340100000000000034010000000000002c000000000000000000000070085c23000000000000000056035606560556085600502400000000000000000000000000000000000056005026000000000000000000000000000000000000560050140000000000000000000000000000000000005203370700000000000070095c2900000000000000005601502a0000000000000000000000000000000000005601502c0000000000000000000000000000000000005601502e000000000000000000000000000000000000560752043704000000000000700a5c31000000000000000056045600501a000000000000000000000000000000000000560050240000000000000000000000000000000000005602560050200000000000000000000000000000000000005601503300000000000000000000000000000000000034000000000000005601501e000000000000000000000000000000000000560a5609520537090000000000001f005603503500000000000000000000000000000000000034000000000000007503750252015201520134030000000000001f00230020002b002700000000000000670200001c0069021f001d001f001f001f00520123003b031d006901"
+          },
+          "consts": [
+            "Return a formatted view of the bytecode operations.",
+            null,
+            9999,
+            [
+              "file",
+              "lineno_width",
+              "offset_width",
+              "label_width",
+              "line_offset",
+              "show_caches",
+              "show_positions"
+            ],
+            [
+              "co_consts",
+              "names",
+              "varname_from_oparg",
+              "labels_map"
+            ],
+            [
+              "linestarts",
+              "line_offset",
+              "lasti",
+              "exception_entries",
+              "co_positions",
+              "original_code",
+              "arg_resolver",
+              "formatter"
+            ],
+            -1
+          ],
+          "names": [
+            "codeobj",
+            "current_offset",
+            "io",
+            "StringIO",
+            "_get_code_array",
+            "adaptive",
+            "show_offsets",
+            "len",
+            "str",
+            "max",
+            "show_positions",
+            "_get_positions_width",
+            "_get_lineno_width",
+            "_linestarts",
+            "_make_labels_map",
+            "co_code",
+            "exception_entries",
+            "Formatter",
+            "_line_offset",
+            "show_caches",
+            "ArgResolver",
+            "co_consts",
+            "co_names",
+            "_varname_from_oparg",
+            "_disassemble_bytes",
+            "co_positions",
+            "getvalue"
+          ],
+          "localsplusnames": [
+            "self",
+            "co",
+            "offset",
+            "output",
+            "code",
+            "offset_width",
+            "lineno_width",
+            "labels_map",
+            "label_width",
+            "formatter",
+            "arg_resolver"
+          ],
+          "localspluskinds": {
+            "hex": "2020202020202020202020"
+          },
+          "filename": "dis.py",
+          "name": "dis",
+          "qualname": "Bytecode.dis",
+          "firstlineno": 1091,
+          "linetable": {
+            "hex": "8000e00d118f5c895c8802d80b0fd70b1ed10b1ed20b2ad81519d71528d115288946e015178846dc0d0f8f5b8a5b8f5d8c5d9866dc1322a032a77da17dd313358844d84145d74152d74152d041529c339c73a433a473a834a379b031a57db064d3233bd31f3cd41b3dd05859884cd80f13d70f22d70f22d00f22dc1f33b042d31f37910ce41f30b014d73141d13141d31f42900cdc1929a822af2aa92ab064d7364cd1364cd3194d884ad81a1b9c63a423a463a82aa36fd32236d31e37d51a37884bdc1821a076d82f3bd82f3bd82e39d82e32d72e3fd12e3fd82e32d72e3ed12e3ed83135d73144d13144f40d061946018849f410001c27b012b71cb11cd82d2faf5ba95bd83a3cd73a50d13a50d8323cf407031c3e884cf408000d1f9874d82a2ed72a3ad12a3ad82b2fd72b3cd12b3cd8252bd83135d73147d13147d82c2eaf4fa94fd32c3dd82d2faf5aa95ad82c38d82932f511080d34f01200141a973f913fd31324f73d000e1b8f5d8f5d8b5dfa"
+          },
+          "exceptiontable": {
+            "hex": "c1074129471705c231441b471705c7170b472809"
+          }
+        },
+        [
+          "_line_offset",
+          "_linestarts",
+          "_original_object",
+          "adaptive",
+          "codeobj",
+          "current_offset",
+          "exception_entries",
+          "first_line",
+          "show_caches",
+          "show_offsets",
+          "show_positions"
+        ]
+      ],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__doc__",
+        "__init__",
+        "__iter__",
+        "__repr__",
+        "classmethod",
+        "from_traceback",
+        "info",
+        "dis",
+        "__static_attributes__",
+        "__classdictcell__"
+      ],
+      "localsplusnames": [
+        "__classdict__"
+      ],
+      "localspluskinds": {
+        "hex": "40"
+      },
+      "filename": "dis.py",
+      "name": "Bytecode",
+      "qualname": "Bytecode",
+      "firstlineno": 1034,
+      "linetable": {
+        "hex": "f887008000f102060508f00e0f052da804f0000f052db854f0000f052dc875f0000f052dd05f64f0000f052dd07378f0000f052df000004a024f02f4000f052df2220d054201f21e020538f008000611f00206050aa875f00006050ab875f30006050af303000611f00206050af21002052ff708250525f000250525"
+      },
+      "exceptiontable": {
+        "hex": ""
+      }
+    },
+    {
+      "type": "code",
+      "argcount": 1,
+      "posonlyargcount": 0,
+      "kwonlyargcount": 0,
+      "stacksize": 8,
+      "flags": 3,
+      "code": {
+        "hex": "80005e00520149007001560150030000000000000000000000000000000000005202520337010000000000007002560250050000000000000000000000000000000000005204520552065207520837040000000000001f00560250050000000000000000000000000000000000005209520a5206520b520837040000000000001f0056025005000000000000000000000000000000000000520c520d5206520e520837040000000000001f0056025005000000000000000000000000000000000000520f521052065211520837040000000000001f0056025005000000000000000000000000000000000000521252135214521537030000000000001f0056025007000000000000000000000000000000000000560052163701000000000000700056005008000000000000000000000000000000000000521438580000642c00001c00521770035c0a0000000000000000500c000000000000000000000000000000000000500e0000000000000000000000000000000000005011000000000000000000000000000000000000340000000000000070044d435600500800000000000000000000000000000000000070035c13000000000000000056005008000000000000000000000000000000000000521834020000000000003b015f01750275035f0034000000000000007005560550110000000000000000000000000000000000003400000000000000700452015201520134030000000000001f005c150000000000000000580456035219340300000000000070065c170000000000000000576050180000000000000000000000000000000000005600501a0000000000000000000000000000000000005600501c0000000000000000000000000000000000005600501e000000000000000000000000000000000000521a37050000000000001f005201230020002b002700000000000000670200001c0069021f001d001f001f001f004c563b031d006901"
+      },
+      "consts": [
+        0,
+        null,
+        true,
+        [
+          "color"
+        ],
+        "-C",
+        "--show-caches",
+        "store_true",
+        "show inline caches",
+        [
+          "action",
+          "help"
+        ],
+        "-O",
+        "--show-offsets",
+        "show instruction offsets",
+        "-P",
+        "--show-positions",
+        "show instruction positions",
+        "-S",
+        "--specialized",
+        "show specialized bytecode",
+        "infile",
+        "?",
+        "-",
+        [
+          "nargs",
+          "default"
+        ],
+        [
+          "args"
+        ],
+        "<stdin>",
+        "rb",
+        "exec",
+        [
+          "show_caches",
+          "adaptive",
+          "show_offsets",
+          "show_positions"
+        ]
+      ],
+      "names": [
+        "argparse",
+        "ArgumentParser",
+        "add_argument",
+        "parse_args",
+        "infile",
+        "sys",
+        "stdin",
+        "buffer",
+        "read",
+        "open",
+        "compile",
+        "dis",
+        "show_caches",
+        "specialized",
+        "show_offsets",
+        "show_positions"
+      ],
+      "localsplusnames": [
+        "args",
+        "argparse",
+        "parser",
+        "name",
+        "source",
+        "infile",
+        "code"
+      ],
+      "localspluskinds": {
+        "hex": "20202020202020"
+      },
+      "filename": "dis.py",
+      "name": "main",
+      "qualname": "main",
+      "firstlineno": 1131,
+      "linetable": {
+        "hex": "8000db0413e00d15d70d24d10d24a834d00d24d30d308046d8040ad70417d104179804986fb06cd81d31f003000518f400010533e0040ad70417d104179804d01e2eb07cd81d37f003000518f400010539e0040ad70417d104179804d01e30b81cd81d39f003000518f40001053be0040ad70417d104179804986fb06cd81d38f003000518f40001053ae0040ad70417d104179808a803b053d00417d40439d80b11d70b1cd10b1ca024d00b1cd30b278044d8070b877b817b9063d40719d80f188804dc111497199119d71121d11121d71126d11126d311288906e00f138f7b897b8804dc0d119024972b912b9874d70d24d40d24a806d8151b975b915b935d8846f703000e25e40b1290369834a016d30b288044dc04078804d71a2ad11a2ab054d73545d13545d81519d71526d11526b074d7374ad1374af70301054c01f707000e25d70d24fa"
+      },
+      "exceptiontable": {
+        "hex": "c33711451605c5160b452609"
+      }
+    },
+    "__main__",
+    [
+      "code_info",
+      "dis",
+      "disassemble",
+      "distb",
+      "disco",
+      "findlinestarts",
+      "findlabels",
+      "show_code",
+      "get_instructions",
+      "Instruction",
+      "Bytecode"
+    ],
+    [
+      "defaults",
+      "kwdefaults",
+      "annotations",
+      "closure",
+      "annotate"
+    ],
+    [
+      null
+    ],
+    [
+      "lineno",
+      "end_lineno",
+      "col_offset",
+      "end_col_offset"
+    ],
+    [
+      "opname",
+      "opcode",
+      "arg",
+      "argval",
+      "argrepr",
+      "offset",
+      "start_offset",
+      "starts_line",
+      "line_number",
+      "label",
+      "positions",
+      "cache_info"
+    ],
+    [
+      null,
+      null,
+      null
+    ],
+    [
+      null,
+      0,
+      null,
+      null,
+      null
+    ],
+    [
+      -1
+    ],
+    [],
+    [
+      []
+    ],
+    [
+      -1,
+      null
+    ]
+  ],
+  "names": [
+    "__doc__",
+    "sys",
+    "types",
+    "collections",
+    "io",
+    "opcode",
+    "__all__",
+    "_opcodes_all",
+    "_cache_format",
+    "_inline_cache_entries",
+    "_nb_ops",
+    "_common_constants",
+    "_intrinsic_1_descs",
+    "_intrinsic_2_descs",
+    "_special_method_names",
+    "_specializations",
+    "_specialized_opmap",
+    "_opcode",
+    "get_executor",
+    "MethodType",
+    "FunctionType",
+    "CodeType",
+    "classmethod",
+    "staticmethod",
+    "type",
+    "_have_code",
+    "opmap",
+    "CONVERT_VALUE",
+    "SET_FUNCTION_ATTRIBUTE",
+    "FUNCTION_ATTR_FLAGS",
+    "ENTER_EXECUTOR",
+    "LOAD_GLOBAL",
+    "LOAD_SMALL_INT",
+    "BINARY_OP",
+    "JUMP_BACKWARD",
+    "FOR_ITER",
+    "SEND",
+    "LOAD_ATTR",
+    "LOAD_SUPER_ATTR",
+    "CALL_INTRINSIC_1",
+    "CALL_INTRINSIC_2",
+    "LOAD_COMMON_CONSTANT",
+    "LOAD_SPECIAL",
+    "LOAD_FAST_LOAD_FAST",
+    "LOAD_FAST_BORROW_LOAD_FAST_BORROW",
+    "STORE_FAST_LOAD_FAST",
+    "STORE_FAST_STORE_FAST",
+    "IS_OP",
+    "CONTAINS_OP",
+    "END_ASYNC_FOR",
+    "CACHE",
+    "list",
+    "opname",
+    "_all_opname",
+    "dict",
+    "_all_opmap",
+    "items",
+    "name",
+    "op",
+    "len",
+    "deoptmap",
+    "_try_compile",
+    "dis",
+    "distb",
+    "COMPILER_FLAG_NAMES",
+    "pretty_flags",
+    "_Unknown",
+    "UNKNOWN",
+    "_get_code_object",
+    "_deoptop",
+    "_get_code_array",
+    "code_info",
+    "_format_code_info",
+    "show_code",
+    "namedtuple",
+    "Positions",
+    "_Instruction",
+    "arg",
+    "argval",
+    "argrepr",
+    "offset",
+    "start_offset",
+    "starts_line",
+    "line_number",
+    "label",
+    "positions",
+    "cache_info",
+    "_ExceptionTableEntryBase",
+    "_ExceptionTableEntry",
+    "_OPNAME_WIDTH",
+    "_OPARG_WIDTH",
+    "_get_cache_size",
+    "_get_jump_target",
+    "Instruction",
+    "Formatter",
+    "ArgResolver",
+    "get_instructions",
+    "_get_const_value",
+    "_get_const_info",
+    "_get_name_info",
+    "_parse_varint",
+    "_parse_exception_table",
+    "_is_backward_jump",
+    "_get_instructions_bytes",
+    "disassemble",
+    "_disassemble_recursive",
+    "_make_labels_map",
+    "_NO_LINENO",
+    "_get_lineno_width",
+    "_get_positions_width",
+    "_disassemble_bytes",
+    "print_instructions",
+    "_disassemble_str",
+    "disco",
+    "_INT_BITS",
+    "_INT_OVERFLOW",
+    "_unpack_opargs",
+    "findlabels",
+    "findlinestarts",
+    "_find_imports",
+    "_find_store_names",
+    "Bytecode",
+    "main",
+    "__name__"
+  ],
+  "localsplusnames": [
+    "base",
+    "family",
+    "specialized"
+  ],
+  "localspluskinds": {
+    "hex": "303030"
+  },
+  "filename": "dis.py",
+  "name": "<module>",
+  "qualname": "<module>",
+  "firstlineno": 1,
+  "linetable": {
+    "hex": "f003010101d90036e3000adb000cdb0012db0009e40014f7020b0102f7000b0102f7000b0102f51a000121f204020b3ae03c48f505020b49018007f006000511e00e13d70e1ed10e1ea005d72032d12032b045b74eb14ed80e19983ca814f003010e2f800af006001116906fd51026800de0191ed01f37d51938d00016d81656d00013e01116d01727d51128800ed80e13904dd50e22800bd81116d01727d51128800ed80c11902bd50c1e8009d81015906fd51026800dd80b10901ad50b1c8008d8070c8856857d8004d80c11902bd50c1e8009d81217d01829d5122a800fd81318d0192bd5132cd00010d81318d0192bd5132cd00010d8171cd01d33d51734d00014d80f14905ed50f24800cd8161bd01c31d51632d00013d82429d02a4dd5244ed00021d8171cd01d33d51734d00014d8181dd01e35d51836d00015d8080d88678d0e8005d80e13904dd50e22800bd81015906fd51026800de0080d88678d0e8005e10e1290368b6c800bd90d1190258b5b800ad81022d71028d21028d6102a814880448822e00b0d9103904bd31020d40b20d00420d00b20d8161a804b9002814fd81719804a8874d30414f10900112bf00e002b3bd72a40d22a40d42a42f503020c02d92a42992c9824d3565cc07b9014d20415d1565c814bd12a42f303020c028008f2080b0129f11a34012a9804f00034012aa044f00034012ab065f00034012ac065f00034012ad8151af00334012ad82b30f50334012af16c010b0162029834f0000b016202a855f0000b016202b855f0000b016202d05156f0000b016202d0676cf5000b016202f022000d0e887bd80c0d887bd80c0d8879d80c0d887dd80b0d8878d80b0d887bd80b0d8878d80a0d887bd80a0dd00f23d80a0dd00f20d8040d887fd8040d8878f0190d1702d00013f21e0c011cf71c02011bf10002011bf10a000b138b2a8007f204150126f22e02014201f20815011af22e020132f2081e011cf040010501249824f400050124f00e000d18d70c22d20c22d8040ff202050506f00c000f13885690618d5af411090d028009f01600101bd70f25d20f25d80412f2020d0506f21c000e20f421111002800cf026001f4201800cd70013d10013d4001bd81e3a800cd70013d10013d4001bd81b53800cd70010d10010d40018d81e54800cd70013d10013d4001bd81f51800cd70014d10014d4001cd81e51800cd70013d10013d4001bf00401052cf00300010dd70019d10019d40021f00800245f01800cd70018d10018d40020d8236c800cd70018d10018d40020d81d65800cd70012d10012d4001ad82173800cd70016d10016d4001ed8226b800cd70017d10017d4001fe01b26d71b31d21b31d0324cd80422f303011c24d00018f406010109d01b33f400010109f006001113800dd80f10800cf204010130f206100112f4244d010121902cf4004d010121f760027101015e01f1007101015e01f768035e01011ff1005e01011ff040031c013ea064f0001c013eb804f0001c013ec075f4001c013ef23c0e0112f2200a011bf2180c011bf21c07010ff2120e0117f22003012bf40a350138f1700117016101a064f00017016101b805f00017016101c805f00017016101d81d22f00317016101d83338f50317016101f0320c0112a074f0000c0112b034f0000c0112c055f0000c0112d0555af0000c0112d0696ef0000c0112f0000040024502f4000c0112f41e0d0116f01e000e14800af2040a0118f2180f010df1220e014a01d82627f0030e014a01d83b3df0030e014a01e02428f0050e014a01e0383cf0050e014a01f006002529f0070e014a01f006003539f5070e014a01f422070137f21202014401f0080009148005f008000d0f8009e010119069a021956dd51024800df2041d0125f23e0e0112f2200c010bf21c150136f22e0d011df7205e010125f1005e010125f4420317014c01f03200040c887ad40319d904088646f10300041af9f44122020c02"
+  },
+  "exceptiontable": {
+    "hex": "c61216501308"
+  }
+}

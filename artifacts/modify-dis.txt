@@ -1,0 +1,148 @@
+   0 RESUME                                   0 
+   2 NOP                                      0 
+   4 LOAD_GLOBAL                              0 win32gui
+  14 LOAD_ATTR                                2 GetWindowLong
+  34 PUSH_NULL                                0 
+  36 LOAD_FAST_BORROW                         0 hwnd
+  38 LOAD_GLOBAL                              4 win32con
+  48 LOAD_ATTR                                6 GWL_STYLE
+  68 CALL                                     2 
+  76 STORE_FAST                               5 style
+  78 LOAD_FAST                                5 style
+  80 STORE_FAST                               6 stripped
+  82 LOAD_FAST_BORROW                         6 stripped
+  84 LOAD_GLOBAL                              4 win32con
+  94 LOAD_ATTR                                8 WS_CAPTION
+ 114 UNARY_INVERT                             0 
+ 116 BINARY_OP                               14 
+ 128 STORE_FAST                               6 stripped
+ 130 LOAD_FAST_BORROW                         6 stripped
+ 132 LOAD_GLOBAL                              4 win32con
+ 142 LOAD_ATTR                               10 WS_THICKFRAME
+ 162 UNARY_INVERT                             0 
+ 164 BINARY_OP                               14 
+ 176 STORE_FAST                               6 stripped
+ 178 LOAD_FAST_BORROW                         6 stripped
+ 180 LOAD_GLOBAL                              4 win32con
+ 190 LOAD_ATTR                               12 WS_BORDER
+ 210 UNARY_INVERT                             0 
+ 212 BINARY_OP                               14 
+ 224 STORE_FAST                               6 stripped
+ 226 LOAD_FAST_BORROW                         6 stripped
+ 228 LOAD_GLOBAL                              4 win32con
+ 238 LOAD_ATTR                               14 WS_SIZEBOX
+ 258 UNARY_INVERT                             0 
+ 260 BINARY_OP                               14 
+ 272 STORE_FAST                               6 stripped
+ 274 LOAD_FAST_BORROW                         6 stripped
+ 276 LOAD_GLOBAL                              4 win32con
+ 286 LOAD_ATTR                               16 WS_POPUP
+ 306 BINARY_OP                               20 
+ 318 STORE_FAST                               6 stripped
+ 320 LOAD_GLOBAL                              0 win32gui
+ 330 LOAD_ATTR                               18 SetWindowLong
+ 350 PUSH_NULL                                0 
+ 352 LOAD_FAST_BORROW                         0 hwnd
+ 354 LOAD_GLOBAL                              4 win32con
+ 364 LOAD_ATTR                                6 GWL_STYLE
+ 384 LOAD_FAST_BORROW                         6 stripped
+ 386 CALL                                     3 
+ 394 POP_TOP                                  0 
+ 396 LOAD_GLOBAL                              0 win32gui
+ 406 LOAD_ATTR                               20 SetWindowPos
+ 426 PUSH_NULL                                0 
+ 428 LOAD_FAST_BORROW                         0 hwnd
+ 430 LOAD_GLOBAL                              4 win32con
+ 440 LOAD_ATTR                               22 HWND_NOTOPMOST
+ 460 LOAD_FAST_BORROW_LOAD_FAST_BORROW       18 x, y
+ 462 LOAD_FAST_BORROW_LOAD_FAST_BORROW       52 width, height
+ 464 LOAD_GLOBAL                              4 win32con
+ 474 LOAD_ATTR                               24 SWP_FRAMECHANGED
+ 494 LOAD_GLOBAL                              4 win32con
+ 504 LOAD_ATTR                               26 SWP_SHOWWINDOW
+ 524 BINARY_OP                                7 
+ 536 CALL                                     7 
+ 544 POP_TOP                                  0 
+ 546 LOAD_GLOBAL                              0 win32gui
+ 556 LOAD_ATTR                                2 GetWindowLong
+ 576 PUSH_NULL                                0 
+ 578 LOAD_FAST_BORROW                         0 hwnd
+ 580 LOAD_GLOBAL                              4 win32con
+ 590 LOAD_ATTR                                6 GWL_STYLE
+ 610 CALL                                     2 
+ 618 STORE_FAST                               7 restored
+ 620 LOAD_FAST_BORROW                         7 restored
+ 622 LOAD_GLOBAL                              4 win32con
+ 632 LOAD_ATTR                                8 WS_CAPTION
+ 652 BINARY_OP                               20 
+ 664 STORE_FAST                               7 restored
+ 666 LOAD_FAST_BORROW                         7 restored
+ 668 LOAD_GLOBAL                              4 win32con
+ 678 LOAD_ATTR                               10 WS_THICKFRAME
+ 698 BINARY_OP                               20 
+ 710 STORE_FAST                               7 restored
+ 712 LOAD_FAST_BORROW                         7 restored
+ 714 LOAD_GLOBAL                              4 win32con
+ 724 LOAD_ATTR                               16 WS_POPUP
+ 744 UNARY_INVERT                             0 
+ 746 BINARY_OP                               14 
+ 758 STORE_FAST                               7 restored
+ 760 LOAD_GLOBAL                              0 win32gui
+ 770 LOAD_ATTR                               18 SetWindowLong
+ 790 PUSH_NULL                                0 
+ 792 LOAD_FAST_BORROW                         0 hwnd
+ 794 LOAD_GLOBAL                              4 win32con
+ 804 LOAD_ATTR                                6 GWL_STYLE
+ 824 LOAD_FAST_BORROW                         7 restored
+ 826 CALL                                     3 
+ 834 POP_TOP                                  0 
+ 836 LOAD_GLOBAL                              0 win32gui
+ 846 LOAD_ATTR                               20 SetWindowPos
+ 866 PUSH_NULL                                0 
+ 868 LOAD_FAST_BORROW                         0 hwnd
+ 870 LOAD_GLOBAL                              4 win32con
+ 880 LOAD_ATTR                               22 HWND_NOTOPMOST
+ 900 LOAD_FAST_BORROW_LOAD_FAST_BORROW       18 x, y
+ 902 LOAD_FAST_BORROW_LOAD_FAST_BORROW       52 width, height
+ 904 LOAD_GLOBAL                              4 win32con
+ 914 LOAD_ATTR                               24 SWP_FRAMECHANGED
+ 934 LOAD_GLOBAL                              4 win32con
+ 944 LOAD_ATTR                               28 SWP_NOSIZE
+ 964 BINARY_OP                                7 
+ 976 LOAD_GLOBAL                              4 win32con
+ 986 LOAD_ATTR                               30 SWP_NOMOVE
+1006 BINARY_OP                                7 
+1018 LOAD_GLOBAL                              4 win32con
+1028 LOAD_ATTR                               26 SWP_SHOWWINDOW
+1048 BINARY_OP                                7 
+1060 CALL                                     7 
+1068 POP_TOP                                  0 
+1070 LOAD_CONST                               1 None
+1072 RETURN_VALUE                             0 
+1074 PUSH_EXC_INFO                            0 
+1076 LOAD_GLOBAL                             32 Exception
+1086 CHECK_EXC_MATCH                          0 
+1088 POP_JUMP_IF_FALSE                       26 
+1092 NOT_TAKEN                                0 
+1094 STORE_FAST                               8 e
+1096 LOAD_GLOBAL                             35 print
+1106 LOAD_CONST                               0 'Error resizing window: '
+1108 LOAD_FAST                                8 e
+1110 FORMAT_SIMPLE                            0 
+1112 BUILD_STRING                             2 
+1114 CALL                                     1 
+1122 POP_TOP                                  0 
+1124 POP_EXCEPT                               0 
+1126 LOAD_CONST                               1 None
+1128 STORE_FAST                               8 e
+1130 DELETE_FAST                              8 
+1132 LOAD_CONST                               1 None
+1134 RETURN_VALUE                             0 
+1136 LOAD_CONST                               1 None
+1138 STORE_FAST                               8 e
+1140 DELETE_FAST                              8 
+1142 RERAISE                                  1 
+1144 RERAISE                                  0 
+1146 COPY                                     3 
+1148 POP_EXCEPT                               0 
+1150 RERAISE                                  1 

@@ -1,0 +1,1021 @@
+I	t	^
+]	P(
+]	P(
+t R
+t!R
+t"R
+t#R
+t$R
+t%R
+t&R
+t'R
+t(R
+t)R
+t*R
+t+R
+t,R
+t-R
+t.R
+t/R
+t0R
+t1R
+t2R
+t3R t4R!t5R"t6R#t7R$t8R%t9R&t:R't;R(t<R2R)
+t=R2R*
+R,4
+R.4
+R04
+tA]BR18X
+tD]A!
+]D4
+]DP
+)3uw
+Gia Y
+u Em - Roblox Window Manager
+u c
+u: pip install pywin32 psutil pillow requests
+y: python MizuAuto.py
+R	V
+frozenFN
+psutil
+win32gui
+pywin32
+PIL
+Pillow
+requestsz
+Installing: z
+pip
+install)
+getattr
+sys
+items
+__import__
+ImportError
+append
+print
+subprocess
+check_call
+executable
+execv
+argv)
+modules
+missing
+mod
+pkgs
+    
+MizuAuto.py
+install_required_modulesr
+M@\
+ng d
+ng cho file resource.
+- Khi ch
+y .py: c
+ng th
+c v
+i script
+- Khi ch
+y .exe (PyInstaller): sys._MEIPASS (th
+c gi
+i n
+n t
+_MEIPASS)
+hasattrr
+path
+dirname
+abspath
+__file__
+join)
+filename
+bases
+  r
+_resource_pathr(
+messageboxFc
+M#\
+runas
+Admin Errorz+Failed to request administrator privileges!)
+ctypes
+windll
+shell32
+IsUserAnAdminr 
+ShellExecuteW
+exit
+	Exceptionr*
+	showerror)
+exes
+request_admin_privilegesr7
+"C'
+pid
+namez
+RobloxPlayerBeta.exec
+IsWindowVisible
+win32process
+GetWindowThreadProcessId
+GetWindowTextr
+hwnd
+_r9
+title
+results
+roblox_pidss
+    
+window_enum_callback
+3find_roblox_processes.<locals>.window_enum_callbackU
+*r)
+setr
+process_iter
+info
+addr
+EnumWindows)
+procrE
+  @@r
+find_roblox_processesrM
+Nr)
+ShowWindow
+win32con
+SW_RESTORE
+SetForegroundWindow)
+bring_window_to_frontrS
+&r)
+W4\
+W4\
+Error resizing window: N)
+GetWindowLongrP
+	GWL_STYLE
+WS_CAPTION
+WS_THICKFRAME
+	WS_BORDER
+WS_SIZEBOX
+WS_POPUP
+SetWindowLong
+SetWindowPos
+HWND_NOTOPMOST
+SWP_FRAMECHANGED
+SWP_SHOWWINDOW
+SWP_NOSIZE
+SWP_NOMOVEr4
+)	r@
+width
+height
+style
+stripped
+restored
+es	
+         r
+modify_roblox_windowrk
+rErgWd,
+R	7
+p	V
+V	!
+V	!
+V	!
+x28+
+#1a1f35
+both
+fill
+expandF
+white
+textrp
+font
+left
+side
+padxc
+flat
+hand2)
+relief
+cursor
+activebackground
+activeforeground
+command
+bdr}
+padyry
+right
+Segoe UI
+Button
+_dk
+pack)
+txtrp
+cmd
+frames
+    
+_btn
+#build_custom_titlebar.<locals>._btn
+Hr)
+Process
+	terminater4
+remove_titlebar)
+do_close
+'build_custom_titlebar.<locals>.do_close
+W1^
+?N)	r
+GetWindowRect
+win32api
+GetSystemMetricsrk
+time
+sleep
+update_titlebar_posr4
+rect2
+cur_wr@
+tbs
+    
+do_maximize
+*build_custom_titlebar.<locals>.do_maximize
+B;C
+SW_MINIMIZE
+withdraw)
+do_minimize
+*build_custom_titlebar.<locals>.do_minimize
+Mr)
+#ef4444u
+#374151u
+x_root
+y_root
+	drag_data)
+begin_drag
+)build_custom_titlebar.<locals>.begin_drag
+Or)
+rT\
+WEV
+Nrc
+geometryr4
+nyr@
+      
+do_drag
+&build_custom_titlebar.<locals>.do_drag
+;B-D*
+<ButtonPress-1>z
+<B1-Motion>z
+<Double-Button-1>c
+<lambda>
+'build_custom_titlebar.<locals>.<lambda>
+-r)
+Error creating titlebar: N)
+bold)
+active_titlebars
+destroyr4
+Toplevel
+overrideredirectr
+	configure
+Framer
+pack_propagate
+Label
+bind
+winfo_children
+isinstancer
+root_appr@
+label
+rectrc
+childrj
+ `              @@@r
+build_custom_titlebarr
+r4rVWS,
+Nrm
+)	r
+IsWindowr
+	deiconifyr
+        r
+A(B'
+target
+args
+daemonN)
+stop_monitoring
+clear
+	threading
+Thread
+_monitor_loop
+start)
+  r
+start_monitoringr
+Ir)
+_monitor_loop.<locals>.<lambda>
+5Gr)
+  r
+7Pr)
+?N)
+is_set
+listr
+afterr4
+   r
+2B&
+LZi
+Monitor rc
+Monitorrd
+GetMonitorInfo
+lenr
+hmon
+hdcr
+idx
+monitorss
+      
+callback
+"get_monitor_info.<locals>.callback
+Nr:
+z	Monitor 1re
+EnumDisplayMonitorsr4
+ @r
+get_monitor_infor
+#070b14z
+#0d1117z
+#111827z
+#1c2536z
+#252f42z
+#2a3650z
+#3a4a6az
+#6366f1z
+#8b5cf6z
+#818cf8z
+#06b6d4z
+#10b981z
+#059669r
+#dc2626z
+#f59e0bz
+#d97706z
+#a855f7
+#14b8a6z
+#f1f5f9z
+#cbd5e1z
+#64748bz
+#475569r
+Consolasc
+rTp
+W1,
+WA,
+WQ,
+#{:02x}{:02x}{:02x})
+lstrip
+int
+format
+max)
+color
+amtr
+      r
+Tr)
+rTp
+W1,
+WA,
+WQ,
+min)
+      r
+_ltr
+Zr)
+t	R
+FlatBtniH
+z$Button with hover + press animation.Nc
+R	S
+/	V
+<Enter>c
+btn
+config
+_hov)
+selfs
+"FlatBtn.__init__.<locals>.<lambda>S
+5Rr)
+<Leave>c
+_bg)
+5Qr)
+_act)
+<ButtonRelease-1>c
+N)	r&
+parentrw
+kwargss
+`      r
+__init__
+FlatBtn.__init__J
+Sr)
+kws
+  r
+FlatBtn.packX
+-r)
+grid)
+  r
+FlatBtn.gridY
+  r
+FlatBtn.configZ
+__name__
+__module__
+__qualname__
+__firstlineno__
+__doc__
+TEXTr,
+__static_attributes__
+__classdictcell__)
+__classdict__s
+t	R
+R	t
+	GlowEntryia
+Entry that glows on focus.c
+R	R
+value
+textvariablere
+insertbackgroundr
+justify
+center
+highlightthicknessr
+	<FocusIn>c
+ACCENT)
+$GlowEntry.__init__.<locals>.<lambda>m
+0Lr)
+<FocusOut>c
+BORDER)
+	StringVar
+var
+Entry
+SURFACE3r<
+ACCENT_H
+FONT
+entryr
+defaultr+
+`    r
+GlowEntry.__init__c
+Mr)
+  r
+GlowEntry.packp
+/r)
+get)
+GlowEntry.getq
+/r)
+  r
+GlowEntry.setr
+/r)
+delete)
+  r
+GlowEntry.deletes
+/r)
+insert)
+  r
+GlowEntry.insertt
+/r)
+R!R
+R"R
+t	R
+R#R
+R$R
+t R t!V
+t"R
+Appix
+Mc\
+R	V
+Roblox Window Manager
+520x760i
+WM_DELETE_WINDOWz
+gia_logo.ico
+gia_logo.png)
+fileTFi
+rootrB
+minsizer
+protocol
+cleanupr(
+exists
+iconbitmapr
+PhotoImage
+	iconphotor4
+auto_enabled
+_refreshing
+_always_top
+_pulse_tick
+	_build_uir
+refresh_window_list
+_scheduled_refresh
+_pulse_dot)
+	_ico_path
+	_png_path
+	_icon_imgs
+     r
+App.__init__y
+,A#G/
+R	7
+R	7
+<Configure>c
+_draw_grad)
+gradr!
+App._build_ui.<locals>.<lambda>
++@r)
+Trr
+vertical
+orientr
+troughcolorre
+yscrollcommandr
+nw)
+window
+anchorc
+all)
+scrollregion)
+bbox)
+cvs
+Er)
+itemconfigre
+bidr
+;r)
+<MouseWheel>c
+^x,
+units
+yview_scroll
+delta)
+Ir)
+_build_headerr
+Canvasru
+	Scrollbar
+yview
+SURFACE2r
+create_window
+bind_all
+_build_windows_card
+_build_size_card
+_build_actions_card
+_build_arrange_card
+_build_statusbar)
+wrap
+vsb
+body
+padr
+`    @@@r
+App._build_ui
+R&V
+^*^*R
+R'R
+p	V	P	
+R(R
+V	R
+V	^,^
+R)R
+R 4
+R!V
+R"\:
+R#7
+R$7
+R%#
+^*^*\
+R	7
+R'R
+^(^(\$
+^ ^ \&
+Image
+ImageTkrr
+imagerp
+outline
+GIA Y
+U EMrv
+  tiktok: Gia Robloxr
+CYAN)
+lnks
+#App._build_header.<locals>.<lambda>
+&Br)
+&9r)
+ALWAYS TOP)
+<Button-1>
+v2.1
+) r
+SURFACEr
+open
+resize
+LANCZOSr|
+	_logo_imgr
+create_ovalrN
+ACCENT2
+create_textr<
+SUBTEXT2
+	_toggle_c
+_draw_toggle
+_toggle_topr
+SUBTEXTrS
+hdrr
+_logo_path
+_img
+tgr
+          @r
+App._build_header
+highlightbackgroundrc
+last
+    r
+_card
+	App._card
+WR\
+Wc\
+R	7
+Wd\
+R	7
+iconrB
+sub
+row
+cols
+       r
+_sec_title
+App._sec_title
+Jr)
+  r
+_sep
+App._sep
+Dr)
+R'R
+R	R
+R	R
+R(R
+R R!7
+WpP>
+R 4
+R"7
+R#,
+R$7
+R%V
+R&#
+))u
+Detected Windowsu%
+ng l
+m m
+i m
+i 3 gi
+yro
+  0 Windows  r
+  Qu
+none)
+selectbackground
+selectforegroundr
+activestylerJ
+<<ListboxSelect>>u
+A S
+ANG CH
+Nrv
+Waiting for Roblox...rD
+indicatoronr
+menu)
+writeNr
+)$r
+	cnt_badger
+Listbox
+TEXT2
+MONO
+lbr
+_lb_selr
+window_menu_var
+OptionMenu
+window_selection_menu
+	trace_add
+_on_menu_select)
+lb_vsb
+mfs
+        r
+App._build_windows_card
+Er)
+R'R
+R(R
+R	7
+R	7
+R	7
+R(^
+R	7
+R	7
+R	7
+R)R
+R ^
+YiT
+R"7
+R#R$7
+R%7
+R&#
+)*u
+Window Sizeu1
+t k
+ch th
+c pixel cho c
+a s
+ Robloxro
+WIDTHr
+500)
+pixels
+HEIGHT
+300z
+PRESET NHANHr
+600
+400r
+800
+450r
+1280
+720i
+Fullscreenc
+window_width_inputrG
+str
+window_height_input)
+hhr!
+wws
+,App._build_size_card.<locals>.mk.<locals>.fnw
+=r)
+`` 
+ App._build_size_card.<locals>.mkv
+	r)
+ew)
+columnr}
+sticky
+weightNr
+BORDER2r&
+	enumerater
+range
+columnconfigure)
+presets
+lblr
+`             r
+App._build_size_cardJ
+R%R
+^	R
+^	R	7
+R&R
+^	R
+^	R	7
+R&R
+^	R
+^	R	7
+^	3
+R'R
+R \
+^	3
+R!\8
+R"7
+R#R
+R$#
+)(u
+Actionsu?
+p d
+ng k
+ch th
+c ho
+c b
+t ch
+ngro
+Applyr
+z	Apply All
+  Start Auto
+z	Interval:rv
+5rD
+if_frames
+)App._build_actions_card.<locals>.<lambda>
+(Br)
+  IDLE  r
+) r
+apply_to_selected_windowrY
+apply_single_buttonr
+ORANGE
+apply_to_all_windows
+apply_all_button
+GREEN
+toggle_auto_detection
+auto_mode_buttonr
+interval_varrS
+auto_badge)
+brr<
+ierI
+       @r
+App._build_actions_card
+*r)
+R$R
+^	3
+R	7
+^	3
+R	7
+R%R
+R R!\
+R"7
+R##
+)&T)
+Arrange Windowsu6
+p x
+p nhi
+u c
+a s
+ Roblox tr
+n m
+n h
+nhro
+t m
+i h
+ng:rv
+2rD
+cfs
+)App._build_arrange_card.<locals>.<lambda>
+(<r)
+  Cascade Stackr
+  Grid Rowsr
+cols_varrV
+PURPLE
+arrange_windows_cascader
+arrange_windows_rows)
+arrb
+      @r
+App._build_arrange_card
+8r)
+^	3
+R	R
+^	3
+R	R
+bottom)
+Ready to operater
+Nr2
+status_dotr
+app_status_displayr3
+sbs
+  r
+App._build_statusbar
+!3r)
+WC,
+^c^(V
+^fR
+p	WB,
+Nr 
+02xr
+winfo_widthr
+create_rectangle)
+stepsr<
+x1s
+            r
+App._draw_grad
+^Z^
+W3R
+^,^
+W3R
+^!^
+W3R
+extentrs
+create_arcrw
+onr
+bg_c
+kxs
+     r
+App._draw_toggle
+Br)
+-topmostN)
+attributesr
+  r
+App._toggle_top
++r)
+M V
+N)	r
+GREEN2ru
+App._pulse_dot
+-r)
+r4R
+p	S
+V	^
+MfS
+L]i
+endTz
+Roblox z
+  z
+<12u
+ pxc
+select_roblox_window)
+lr!
+)App.refresh_window_list.<locals>.<lambda>@
+0Lr)
+ Window
+sr-
+m th
+y u
+a s
+ Roblox
+successr
+disabled)
+stater
+ng t
+m th
+y c
+a s
+ Roblox n
+warnFN)
+roblox_window_mapping
+roblox_window_indicesr
+ENDr
+add_commandr
+keysr
+set_statusrW
+hwndsr
+`         r
+App.refresh_window_list&
+0.I8
+A8H9
+98I5
+8	J
+App._scheduled_refreshR
+6r)
+W2^
+TFN)	r
+curselectionr
+selr
+    r
+App._lb_selV
+   r
+App._on_menu_select_
+*r)
+   r
+App.select_roblox_windowf
+^d8
+^d8
+iu*
+ch th
+c t
+i thi
+u l
+ 100
+100!Nu
+i nh
+p li
+uu&
+Vui l
+ng nh
+p c
+c s
+p l
+ValueError)
+   r
+	_get_size
+App._get_sizel
+A+A2
+2"B
+rE\
+W'W
+Lvi
+Info
+2No Roblox windows found. Please open Roblox first.Nr
+Applied r
+showinfor
+)	r!
+szr
+         r
+App.apply_to_selected_window|
+ 'D-
+r#\
+WWW
+R	V
+a s
+)	r!
+         r
+App.apply_to_all_windows
+5'D
+R	\
+  Stop Auto)
+  RUNNING  r
+Auto mode b
+ng Auto moder
+REDrZ
+_auto_loopr
+App.toggle_auto_detection
+<r)
+^d8
+^d8
+YE^
+Y#4
+intervalr
+      r
+App._auto_loop
+A*D 
+=1E	
+ !E
+r#\
+rV\
+We^
+W#4
+ng b
+ng t
+m th
+y c
+a s
+ Roblox!r
+p x
+p u
+a s
+ Cascader
+       r
+App.arrange_windows_cascade
+6r)
+r#\
+WV,
+V	\ 
+W#4
+R	V
+Grid r
+: r
+math
+ceil
+sqrtr4
+cols
+rowsr<
+          r
+App.arrange_windows_rows
+errorr
+msg
+kind
+colorss
+    r
+App.set_status
+<r)
+FN)	r~
+  r
+App.cleanup
+)#r7
+__main__)
+)Fr;
+tkinterr
+Eventr
+stop_detectionr~
+BG2r
+RED2rS
+ORANGE2rg
+TEALr<
+Tkru
+mainloopr
+<module>r

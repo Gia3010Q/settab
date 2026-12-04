@@ -1,0 +1,139 @@
+//! Pure placement calculations; no platform APIs or GUI thread access.
+
+use crate::model::{AppResult, Rect, Size};
+
+const MAX_WINDOWS: usize = 10_000;
+const CASCADE_STEP: i64 = 30;
+
+#[derive(Clone, Copy, Debug, Eq, PartialEq)]
+pub enum Layout {
+    Cascade,
+    Grid,
+}
+
+/// Return outer window rectangles, including the native window frame.
+/// Grid refuses to overflow; cascade deliberately overlaps
+/// and wraps back to the first position when its last visible slot is used.
+pub fn arrange(
+    count: usize,
+    size: Size,
+    area: Rect,
+    columns: usize,
+    kind: Layout,
+) -> AppResult<Vec<Rect>> {
+    size.validate()?;
+    if count > MAX_WINDOWS {
+        return Err(format!("Refusing to arrange more than {MAX_WINDOWS} windows"));
+    }
+    // Native APIs take i32 coordinates. Check monitor edges before casting any
+    // calculated coordinate back from the wider arithmetic below.
+    area.validate().map_err(|error| format!("Invalid monitor work area: {error}"))?;
+    if kind == Layout::Grid && columns == 0 {
+        return Err("Grid columns must be at least 1".into());
+    }
+    if count == 0 {
+        return Ok(Vec::new());
+    }
+    let width = i64::from(size.width);
+    let total_height = i64::from(size.height);
+    let available_width = i64::from(area.width);
+    let available_height = i64::from(area.height);
+    if width > available_width || total_height > available_height {
+        return Err(format!(
+            "A {}x{} window does not fit the {}x{} work area",
+            size.width, size.height, area.width, area.height
+        ));
+    }
+    let (cols, slots) = match kind {
+        Layout::Grid => {
+            let cols = columns.min(count);
+            let rows = count / cols + usize::from(count % cols != 0);
+            if cols as i64 > available_width / width
+                || rows as i64 > available_height / total_height
+            {
+                return Err(format!(
+                    "Grid with {cols} columns and {rows} rows does not fit; reduce the size or use cascade"
+                ));
+            }
+            (cols, 0)
+        }
+        Layout::Cascade => {
+            let slots = ((available_width - width) / CASCADE_STEP)
+                .min((available_height - total_height) / CASCADE_STEP)
+                + 1;
+            (0, slots as usize)
+        }
+    };
+    let mut result = Vec::new();
+    result.try_reserve_exact(count).map_err(|e| format!("Cannot allocate layout: {e}"))?;
+    for index in 0..count {
+        let (dx, dy) = match kind {
+            Layout::Grid => ((index % cols) as i64 * width, (index / cols) as i64 * total_height),
+            Layout::Cascade => {
+                let offset = (index % slots) as i64 * CASCADE_STEP;
+                (offset, offset)
+            }
+        };
+        result.push(Rect {
+            x: (i64::from(area.x) + dx) as i32,
+            y: (i64::from(area.y) + dy) as i32,
+            width: size.width,
+            height: size.height,
+        });
+    }
+    Ok(result)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn area() -> Rect {
+        Rect { x: -1920, y: -100, width: 1920, height: 1080 }
+    }
+
+    #[test]
+    fn grid_preserves_negative_monitor_origin_and_outer_dimensions() {
+        let rects = arrange(4, Size::default(), area(), 2, Layout::Grid).unwrap();
+        assert_eq!(rects[0], Rect { x: -1920, y: -100, width: 500, height: 300 });
+        assert_eq!(rects[1].x, -1420);
+        assert_eq!(rects[2].y, 200);
+        for rect in rects {
+            assert!(rect.x >= area().x);
+            assert!(rect.y >= area().y);
+            assert!(rect.x + rect.width <= area().x + area().width);
+            assert!(rect.y + rect.height <= area().y + area().height);
+        }
+    }
+
+    #[test]
+    fn grid_rejects_offscreen_layout_and_zero_columns() {
+        assert!(arrange(8, Size::default(), area(), 4, Layout::Grid).is_err());
+        assert!(arrange(1, Size::default(), area(), 0, Layout::Grid).is_err());
+        assert!(arrange(1, Size { width: 500, height: 1081 }, area(), 1, Layout::Grid).is_err());
+    }
+
+    #[test]
+    fn unused_grid_columns_do_not_consume_space() {
+        assert!(arrange(1, Size::default(), area(), usize::MAX, Layout::Grid).is_ok());
+    }
+
+    #[test]
+    fn cascade_wraps_without_losing_reachability() {
+        let small = Rect { x: 10, y: 20, width: 560, height: 360 };
+        let rects = arrange(4, Size::default(), small, 0, Layout::Cascade).unwrap();
+        assert_eq!(rects[0].x, 10);
+        assert_eq!(rects[1].x, 40);
+        assert_eq!(rects[2].x, 70);
+        assert_eq!(rects[3], rects[0]);
+        assert_eq!(rects[2].y + rects[2].height, small.y + small.height);
+    }
+
+    #[test]
+    fn malformed_geometry_does_not_overflow_or_allocate_unbounded_memory() {
+        let bad = Rect { x: i32::MAX, y: 0, width: 1000, height: 1000 };
+        assert!(arrange(1, Size::default(), bad, 1, Layout::Grid).is_err());
+        assert!(arrange(usize::MAX, Size::default(), area(), 1, Layout::Cascade).is_err());
+        assert!(arrange(0, Size::default(), area(), 1, Layout::Grid).unwrap().is_empty());
+    }
+}

@@ -1,0 +1,60 @@
+name: Build Windows EXE
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install Rust (stable, MSVC)
+        run: |
+          rustup toolchain install stable --profile minimal --component clippy
+          rustup default stable
+          rustc -vV
+
+      - name: Locate rc.exe (Windows SDK) for icon/manifest
+        shell: pwsh
+        run: |
+          $rc = Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\bin" -Recurse -Filter rc.exe |
+                Where-Object { $_.FullName -match '\\x64\\rc\.exe$' } |
+                Sort-Object FullName -Descending | Select-Object -First 1
+          if (-not $rc) { throw "rc.exe not found in Windows SDK" }
+          "RC=$($rc.FullName)" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          "SETTAB_REQUIRE_RESOURCES=1" | Out-File -FilePath $env:GITHUB_ENV -Append -Encoding utf8
+          Write-Host "Using $($rc.FullName)"
+
+      - name: Check Windows code
+        run: cargo check --all-targets
+
+      - name: Clippy
+        run: cargo clippy --all-targets
+
+      - name: Test
+        run: cargo test
+
+      - name: Build release EXE
+        run: cargo build --release
+
+      - name: CLI smoke test
+        shell: pwsh
+        run: |
+          $exe = "target\release\settab.exe"
+          & $exe --help | Out-Host
+          & $exe --check-config --config settab.example.conf | Out-Host
+          if ($LASTEXITCODE -ne 0) { throw "check-config failed" }
+          & $exe --demo --config settab.example.conf | Out-Host
+          if ($LASTEXITCODE -ne 0) { throw "demo failed" }
+
+      - name: Upload settab.exe
+        uses: actions/upload-artifact@v4
+        with:
+          name: settab-windows-x64
+          path: |
+            target/release/settab.exe
+            settab.example.conf
+            README.md

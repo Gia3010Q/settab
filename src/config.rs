@@ -22,7 +22,7 @@ pub struct Config {
     pub columns: usize,
     pub monitor: usize,
     pub always_on_top: bool,
-    /// Grid Rows sizes every window to fill the monitor instead of using width/height.
+    /// Grid Rows shrinks width/height (same aspect ratio) when the grid would not fit.
     pub fit_grid: bool,
 }
 

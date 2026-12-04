@@ -107,9 +107,59 @@ pub fn fit_grid_size(count: usize, columns: usize, area: Rect) -> AppResult<Size
     Ok(size)
 }
 
+/// Size used by Grid Rows: the user's `wanted` size, shrunk proportionally
+/// (aspect ratio kept) only when the grid would not fit `area`. Never enlarges.
+/// With `shrink == false` the wanted size is returned unchanged and
+/// [`arrange`] reports an overflow instead.
+pub fn grid_size(count: usize, columns: usize, area: Rect, wanted: Size, shrink: bool) -> AppResult<Size> {
+    wanted.validate()?;
+    if !shrink {
+        return Ok(wanted);
+    }
+    let cell = fit_grid_size(count, columns, area)?;
+    if wanted.width <= cell.width && wanted.height <= cell.height {
+        return Ok(wanted);
+    }
+    // scale = min(cell.w / wanted.w, cell.h / wanted.h), computed exactly in integers.
+    let (w, h) = (i64::from(wanted.width), i64::from(wanted.height));
+    let (cw, ch) = (i64::from(cell.width), i64::from(cell.height));
+    let size = if cw * h <= ch * w {
+        Size { width: cw as i32, height: (h * cw / w) as i32 }
+    } else {
+        Size { width: (w * ch / h) as i32, height: ch as i32 }
+    };
+    size.validate().map_err(|_| {
+        format!("Thu nhỏ {}×{} cho {count} cửa sổ sẽ nhỏ hơn 100×100; hãy đổi số cột hoặc kích thước",
+            wanted.width, wanted.height)
+    })?;
+    Ok(size)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn grid_size_keeps_the_set_size_and_only_shrinks_proportionally() {
+        let work = Rect { x: 0, y: 0, width: 1920, height: 1040 };
+        let set = Size { width: 600, height: 400 };
+        // Fits: exactly the size the user set, never enlarged to fill the screen.
+        assert_eq!(grid_size(1, 3, work, set, true).unwrap(), set);
+        assert_eq!(grid_size(6, 3, work, set, true).unwrap(), set);
+        // 4 columns of 600 px do not fit 1920: shrink to 480 wide, keep 3:2.
+        let shrunk = grid_size(8, 4, work, set, true).unwrap();
+        assert_eq!(shrunk, Size { width: 480, height: 320 });
+        assert!(arrange(8, shrunk, work, 4, Layout::Grid).is_ok());
+        // Height-limited: 9 rows of 400 px into 1040.
+        let tall = grid_size(9, 1, work, set, true).unwrap();
+        assert_eq!(tall, Size { width: 172, height: 115 });
+        assert!(arrange(9, tall, work, 1, Layout::Grid).is_ok());
+        // Shrinking off: unchanged, and arrange reports the overflow.
+        assert_eq!(grid_size(8, 4, work, set, false).unwrap(), set);
+        assert!(arrange(8, set, work, 4, Layout::Grid).is_err());
+        // Would go below 100×100.
+        assert!(grid_size(30, 1, work, set, true).is_err());
+    }
 
     #[test]
     fn fit_grid_fills_the_work_area_and_uses_only_needed_columns() {

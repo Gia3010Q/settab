@@ -103,7 +103,7 @@ File UTF-8 `key=value`, hỗ trợ dòng trống và comment cả dòng `#`, kh�
 | `columns` | 2 | 1..=256 |
 | `monitor` | 0 | 0..=255, zero-based trong danh sách monitor hiện tại; phải kiểm tra còn tồn tại khi dùng |
 | `always_on_top` | false | Chỉ `true` hoặc `false`, cho app |
-| `fit_grid` | true | Grid Rows “Tự vừa màn hình”: tự chia kích thước để mọi cửa sổ lấp đầy work area (mỗi ô ≥ 100×100); `false` dùng width/height |
+| `fit_grid` | true | Grid Rows luôn dùng width/height; `true` = tự thu nhỏ giữ tỉ lệ khi lưới không vừa work area (không bao giờ phóng to, mỗi ô ≥ 100×100); `false` = báo lỗi nếu không vừa |
 
 Không có khóa auto-start trong giao diện cấu hình hiện tại. Số monitor trong file là index, không là định danh hardware bền vững; rút/cắm monitor có thể thay đổi index. Khi index không tồn tại phải báo hoặc chọn fallback có thông tin rõ.
 

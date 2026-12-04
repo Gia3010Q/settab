@@ -19,7 +19,7 @@ mod native {
     use std::time::{Duration, Instant};
 
     use settab::config::Config;
-    use settab::layout::{arrange, fit_grid_size, Layout};
+    use settab::layout::{arrange, grid_size, Layout};
     use settab::logging::Logger;
     use settab::model::{AppResult, Monitor, Size, WindowId, WindowInfo};
     use settab::platform::NativeBackend;
@@ -316,7 +316,7 @@ mod native {
             self.edit(theme, ID_COLUMNS, &self.config.columns.to_string(), (148, top + 68, 46, 28), Align::Fixed, Font::Normal)?;
             self.label(theme, "cột", (202, top + 72, 40, 20), Align::Fixed, Font::Normal, SOFT, TextAlign::Left, SURFACE)?;
             self.combo(theme, ID_MONITOR, (300, top + 68, 190, 220), Align::Right)?;
-            self.add(theme, ID_FIT, "BUTTON", "Tự vừa màn hình (Grid bỏ qua WIDTH × HEIGHT)", WS_TABSTOP | BS_OWNERDRAW as u32,
+            self.add(theme, ID_FIT, "BUTTON", "Tự thu nhỏ nếu lưới không vừa màn hình", WS_TABSTOP | BS_OWNERDRAW as u32,
                 (30, top + 106, 400, 24), Align::Fixed, Font::Normal, Kind::Check, SURFACE)?;
             self.button(theme, ID_CASCADE, "Cascade Stack", (30, top + 140, 226, 40), Align::Scale)?;
             self.button(theme, ID_GRID, "Grid Rows", (264, top + 140, 226, 40), Align::Scale)?;
@@ -472,9 +472,10 @@ mod native {
             if self.windows.is_empty() { return Err("Không tìm thấy cửa sổ Roblox!".into()); }
             let monitor = self.monitors.get(self.config.monitor).ok_or("Màn hình không còn tồn tại; hãy quét lại")?;
             let count = self.windows.len();
-            // Grid + "Tự vừa màn hình": one click sizes every window to fill the monitor.
-            let size = if kind == Layout::Grid && self.config.fit_grid {
-                fit_grid_size(count, self.config.columns, monitor.work)?
+            // Grid keeps WIDTH × HEIGHT; with "Tự thu nhỏ" it shrinks (same aspect
+            // ratio) only when the grid would not fit the monitor.
+            let size = if kind == Layout::Grid {
+                grid_size(count, self.config.columns, monitor.work, self.config.size, self.config.fit_grid)?
             } else { self.config.size };
             let positions = arrange(count, size, monitor.work, self.config.columns, kind)?;
             let mut errors = Vec::new();
@@ -483,7 +484,8 @@ mod native {
             }
             if !errors.is_empty() { return Err(errors.join("; ")); }
             let name = if kind == Layout::Grid { "lưới" } else { "chồng (cascade)" };
-            self.status(&format!("Đã xếp {name} {count} cửa sổ · {}×{}", size.width, size.height), Level::Info);
+            let note = if size != self.config.size { " (đã thu nhỏ cho vừa màn hình)" } else { "" };
+            self.status(&format!("Đã xếp {name} {count} cửa sổ · {}×{}{note}", size.width, size.height), Level::Info);
             self.refresh(false)
         }
         fn set_top(&mut self, enabled: bool) -> AppResult<()> {

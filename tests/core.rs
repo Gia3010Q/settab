@@ -18,11 +18,12 @@ fn shipped_example_matches_runtime_defaults() {
 
 #[test]
 fn configuration_accepts_windows_text_and_all_boundary_values() {
-    let text = "\u{feff}# Windows text\r\nwidth=100\r\nheight=16384\r\ninterval_secs=86400\r\nrefresh_secs=3600\r\ncolumns=256\r\nmonitor=255\r\nalways_on_top=true\r\n";
+    let text = "\u{feff}# Windows text\r\nwidth=100\r\nheight=16384\r\ninterval_secs=86400\r\nrefresh_secs=3600\r\ncolumns=256\r\nmonitor=255\r\nalways_on_top=true\r\nfit_grid=false\r\n";
     let config = Config::parse(text).unwrap();
     assert_eq!(config.size, Size { width: 100, height: 16_384 });
     assert_eq!(config.monitor, 255);
     assert!(config.always_on_top);
+    assert!(!config.fit_grid);
     let dir = TempDir::new();
     let path = dir.path().join("nested").join("cấu hình.conf");
     config.save(&path).unwrap();
@@ -40,6 +41,7 @@ fn malformed_config_reports_line_or_field_instead_of_silently_using_defaults() {
         ("columns=0", "columns must be"),
         ("monitor=256", "monitor must be"),
         ("always_on_top=True", "always_on_top must be true or false"),
+        ("fit_grid=yes", "fit_grid must be true or false"),
         ("width=500 # inline comments unsupported", "invalid number for width"),
         ("width=500\u{feff}", "invalid number for width"),
         ("height=99", "width and height must"),

@@ -84,9 +84,57 @@ pub fn arrange(
     Ok(result)
 }
 
+/// Outer size that lets `count` windows in `columns` columns exactly fill
+/// `area` (Grid Rows with "Tự vừa màn hình"). Unused columns are not counted,
+/// so 2 windows with 3 columns become two half-width windows.
+pub fn fit_grid_size(count: usize, columns: usize, area: Rect) -> AppResult<Size> {
+    area.validate().map_err(|error| format!("Invalid monitor work area: {error}"))?;
+    if columns == 0 {
+        return Err("Grid columns must be at least 1".into());
+    }
+    if count == 0 || count > MAX_WINDOWS {
+        return Err(format!("Grid needs 1..={MAX_WINDOWS} windows"));
+    }
+    let cols = columns.min(count);
+    let rows = count.div_ceil(cols);
+    let width = (i64::from(area.width) / cols as i64).min(16_384) as i32;
+    let height = (i64::from(area.height) / rows as i64).min(16_384) as i32;
+    let size = Size { width, height };
+    size.validate().map_err(|_| {
+        format!("{count} cửa sổ với {cols} cột không vừa màn hình {}×{} (mỗi ô phải ≥ 100×100); hãy giảm số cửa sổ hoặc đổi số cột",
+            area.width, area.height)
+    })?;
+    Ok(size)
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn fit_grid_fills_the_work_area_and_uses_only_needed_columns() {
+        let work = Rect { x: -1920, y: 0, width: 1920, height: 1040 };
+        assert_eq!(fit_grid_size(6, 3, work).unwrap(), Size { width: 640, height: 520 });
+        assert_eq!(fit_grid_size(2, 3, work).unwrap(), Size { width: 960, height: 1040 });
+        assert_eq!(fit_grid_size(5, 2, work).unwrap(), Size { width: 960, height: 346 });
+        let size = fit_grid_size(7, 3, work).unwrap();
+        let rects = arrange(7, size, work, 3, Layout::Grid).unwrap();
+        assert_eq!(rects.len(), 7);
+        for r in &rects {
+            assert!(r.x >= work.x && r.x + r.width <= work.x + work.width);
+            assert!(r.y >= work.y && r.y + r.height <= work.y + work.height);
+        }
+    }
+
+    #[test]
+    fn fit_grid_rejects_cells_below_minimum_and_bad_input() {
+        let work = Rect { x: 0, y: 0, width: 1920, height: 1040 };
+        assert_eq!(fit_grid_size(40, 4, work).unwrap().height, 104); // 10 rows still fit
+        assert!(fit_grid_size(44, 4, work).is_err()); // 11 rows of 94 px do not
+        assert!(fit_grid_size(11, 1, work).is_err());
+        assert!(fit_grid_size(4, 0, work).is_err());
+        assert!(fit_grid_size(0, 2, work).is_err());
+    }
 
     fn area() -> Rect {
         Rect { x: -1920, y: -100, width: 1920, height: 1080 }

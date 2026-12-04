@@ -22,6 +22,8 @@ pub struct Config {
     pub columns: usize,
     pub monitor: usize,
     pub always_on_top: bool,
+    /// Grid Rows sizes every window to fill the monitor instead of using width/height.
+    pub fit_grid: bool,
 }
 
 impl Default for Config {
@@ -33,6 +35,7 @@ impl Default for Config {
             columns: 2,
             monitor: 0,
             always_on_top: false,
+            fit_grid: true,
         }
     }
 }
@@ -107,11 +110,14 @@ impl Config {
                 "refresh_secs" => config.refresh_secs = number!(),
                 "columns" => config.columns = number!(),
                 "monitor" => config.monitor = number!(),
-                "always_on_top" => config.always_on_top = match value {
-                    "true" => true,
-                    "false" => false,
-                    _ => return Err(format!("line {}: always_on_top must be true or false", index + 1)),
-                },
+                "always_on_top" | "fit_grid" => {
+                    let flag = match value {
+                        "true" => true,
+                        "false" => false,
+                        _ => return Err(format!("line {}: {key} must be true or false", index + 1)),
+                    };
+                    if key == "always_on_top" { config.always_on_top = flag } else { config.fit_grid = flag }
+                }
                 _ => return Err(format!("line {}: unknown key {key:?}", index + 1)),
             }
         }
@@ -140,9 +146,9 @@ impl Config {
                 "# SetTab configuration; dimensions are outer window pixels.\n\
                  # monitor is a zero-based index in the current monitor list.\n\
                  width={}\nheight={}\ninterval_secs={}\nrefresh_secs={}\n\
-                 columns={}\nmonitor={}\nalways_on_top={}\n",
+                 columns={}\nmonitor={}\nalways_on_top={}\nfit_grid={}\n",
                 self.size.width, self.size.height, self.interval_secs, self.refresh_secs,
-                self.columns, self.monitor, self.always_on_top
+                self.columns, self.monitor, self.always_on_top, self.fit_grid
             ).map_err(|error| format!("Cannot write {}: {error}", temporary.display()))?;
             file.sync_all().map_err(|error| format!("Cannot flush {}: {error}", temporary.display()))?;
             drop(file);

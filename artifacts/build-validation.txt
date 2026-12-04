@@ -101,3 +101,8 @@ rustup target add x86_64-pc-windows-gnu   NOT RUN: download from static.rust-lan
 cargo check --target x86_64-pc-windows-gnu NOT RUN (no Windows std); the earlier "1.100.1 PASS" record above could not be reproduced
 Wine 9.0                         crashes at startup in this sandbox (free(): invalid pointer); no runtime test of Windows binaries
 CONCLUSION: Linux build/test/clippy PASS 30/30; resources verified in a real PE; Windows Rust code not type-checked in this run.
+
+==== GitHub Actions windows-latest 2026-12-04 (rustc 1.100.1 x86_64-pc-windows-msvc) ====
+Run 47268051531: cargo check --all-targets PASS; cargo test PASS 30/30; cargo build --release PASS (rc.exe 10.0.26100.0, resources required); CLI smoke PASS; artifact settab-windows-x64 uploaded.
+clippy: 11 style warnings in src/ui.rs (same-type casts, too_many_arguments, IsDialogMessageW &mut) -> fixed; workflow now uses -D warnings.
+Note: rustc 1.100.1 exists (stable on 2026-11-25); the earlier record above was not fabricated.

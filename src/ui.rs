@@ -147,6 +147,7 @@ mod native {
         }
         fn scaled(&self, value: i32) -> i32 { (value as i64 * i64::from(self.dpi) / 96) as i32 }
         fn unscaled(&self, value: i32) -> i32 { (i64::from(value) * 96 / i64::from(self.dpi)) as i32 }
+        #[allow(clippy::too_many_arguments)]
         fn add(&mut self, theme: &Theme, id: usize, class: &str, text: &str, style: u32,
             x: i32, y: i32, width: i32, height: i32, align: Align, font: Font) -> AppResult<()> {
             let handle = unsafe { CreateWindowExW(0, wide(class).as_ptr(), wide(text).as_ptr(),
@@ -157,10 +158,12 @@ mod native {
             self.controls.push(Control { id, handle, x, y, width, height, align, font });
             Ok(())
         }
+        #[allow(clippy::too_many_arguments)]
         fn label(&mut self, theme: &Theme, text: &str, x: i32, y: i32, w: i32, font: Font) -> AppResult<()> {
             let id = 1000 + self.controls.len();
-            self.add(theme, id, "STATIC", text, SS_LEFT as u32, x, y, w, 22, Align::Grow, font)
+            self.add(theme, id, "STATIC", text, SS_LEFT, x, y, w, 22, Align::Grow, font)
         }
+        #[allow(clippy::too_many_arguments)]
         fn button(&mut self, theme: &Theme, id: usize, text: &str, x: i32, y: i32, w: i32, align: Align) -> AppResult<()> {
             self.add(theme, id, "BUTTON", text, WS_TABSTOP | BS_OWNERDRAW as u32,
                 x, y, w, 32, align, Font::Normal)
@@ -179,7 +182,7 @@ mod native {
             self.label(theme, "🎮  Detected Windows", 28, 113, 360, Font::Heading)?;
             self.label(theme, &format!("Tự động làm mới mỗi {} giây", self.config.refresh_secs),
                 28, 139, 360, Font::Normal)?;
-            self.add(theme, ID_COUNT, "STATIC", "0 Windows", SS_LEFT as u32, 28, 173, 300, 22, Align::Grow, Font::Normal)?;
+            self.add(theme, ID_COUNT, "STATIC", "0 Windows", SS_LEFT, 28, 173, 300, 22, Align::Grow, Font::Normal)?;
             self.button(theme, ID_SCAN, "🔍  Quét", 386, 164, 106, Align::Right)?;
             self.add(theme, ID_LIST, "LISTBOX", "", WS_TABSTOP | WS_BORDER | WS_VSCROLL | LBS_NOTIFY as u32 | LBS_NOINTEGRALHEIGHT as u32,
                 28, 204, 464, 91, Align::Grow, Font::Normal)?;
@@ -207,7 +210,7 @@ mod native {
             self.label(theme, "Interval:", 28, 702, 76, Font::Normal)?;
             self.edit(theme, ID_INTERVAL, &self.config.interval_secs.to_string(), 108, 696, 64)?;
             self.label(theme, "giây", 184, 702, 70, Font::Normal)?;
-            self.add(theme, ID_BADGE, "STATIC", "IDLE", SS_RIGHT as u32, 352, 702, 140, 22, Align::Right, Font::Heading)?;
+            self.add(theme, ID_BADGE, "STATIC", "IDLE", SS_RIGHT, 352, 702, 140, 22, Align::Right, Font::Heading)?;
             self.label(theme, "⊞  Arrange Windows", 28, 757, 430, Font::Heading)?;
             self.label(theme, "Sắp xếp nhiều cửa sổ Roblox trên màn hình", 28, 783, 450, Font::Normal)?;
             self.label(theme, "Số cột mỗi hàng:", 28, 818, 140, Font::Normal)?;
@@ -219,7 +222,7 @@ mod native {
             self.button(theme, ID_GRID, "⊞  Grid Rows", 266, 852, 226, Align::Grow)?;
             self.button(theme, ID_SAVE, "Lưu cấu hình", 28, 904, 226, Align::Fixed)?;
             self.button(theme, ID_RESTORE, "Khôi phục cửa sổ", 266, 904, 226, Align::Grow)?;
-            self.add(theme, ID_STATUS, "STATIC", "●  Ready to operate", SS_LEFT as u32,
+            self.add(theme, ID_STATUS, "STATIC", "●  Ready to operate", SS_LEFT,
                 12, 0, 496, 24, Align::Grow, Font::Normal)?;
             self.update_monitors()?;
             self.set_top(self.config.always_on_top)?;
@@ -398,9 +401,9 @@ mod native {
             self.status(if enabled { "Auto mode bắt đầu" } else { "Đã dừng Auto mode" }, if enabled { GREEN } else { ORANGE });
         }
         fn command(&mut self, id: usize, notification: u32) -> AppResult<()> {
-            if (id == ID_LIST && notification == LBN_SELCHANGE as u32)
-                || (id == ID_SELECTION && notification == CBN_SELCHANGE as u32) { return self.select(id); }
-            if notification != BN_CLICKED as u32 { return Ok(()); }
+            if (id == ID_LIST && notification == LBN_SELCHANGE)
+                || (id == ID_SELECTION && notification == CBN_SELCHANGE) { return self.select(id); }
+            if notification != BN_CLICKED { return Ok(()); }
             match id {
                 ID_SCAN => { self.update_monitors()?; self.refresh(true) }
                 ID_PRESET1 | ID_PRESET2 | ID_PRESET3 | ID_FULLSCREEN => {
@@ -602,7 +605,7 @@ mod native {
             }
             WM_COMMAND => {
                 if let Ok(mut app) = state.app.try_borrow_mut() {
-                    let id = (wparam & 0xffff) as usize;
+                    let id = wparam & 0xffff;
                     let notification = ((wparam >> 16) & 0xffff) as u32;
                     let result = app.command(id, notification);
                     app.report(result);
@@ -737,7 +740,7 @@ mod native {
                 let received = GetMessageW(&mut message, null_mut(), 0, 0);
                 if received == -1 { break Err(error("GetMessageW")); }
                 if received == 0 { break Ok(()); }
-                if IsDialogMessageW(hwnd, &mut message) == 0 { TranslateMessage(&message); DispatchMessageW(&message); }
+                if IsDialogMessageW(hwnd, &message) == 0 { TranslateMessage(&message); DispatchMessageW(&message); }
             };
             if IsWindow(hwnd) != 0 { DestroyWindow(hwnd); }
             // WndProc has cleared GWLP_USERDATA; state/fonts outlive the window.

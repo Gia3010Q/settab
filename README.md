@@ -76,12 +76,12 @@ cargo build --release --target x86_64-pc-windows-gnu
 | CLI `--help`, `--check-config`, `--demo`, chạy GUI trên Linux | Đúng hợp đồng (GUI trên Linux trả lỗi yêu cầu Windows, exit 1) |
 | `windres` biên dịch `settab.rc` → COFF `.rsrc` | **PASS** |
 | Link resource vào một EXE PE64 mẫu bằng MinGW và đọc lại bằng `pefile` | **PASS**: RT_GROUP_ICON 1 (6 ảnh PNG), RT_MANIFEST 1 (asInvoker + PerMonitorV2), RT_VERSION tiếng Việt đúng |
-| `cargo check/build --target x86_64-pc-windows-gnu` | **Chưa chạy được ở môi trường này**: không tải được `rust-std` cho Windows (static.rust-lang.org bị chặn) |
-| Chạy EXE dưới Wine | **Không chạy được**: Wine 9.0 crash khi khởi tạo trong sandbox |
+| `cargo check/build --target x86_64-pc-windows-gnu` trên Linux | Không chạy được ở môi trường đó (không tải được `rust-std` Windows) |
+| Chạy EXE dưới Wine | Không chạy được: Wine 9.0 crash khi khởi tạo trong sandbox |
 
-Bản README trước ghi "rustc 1.100.1" và Windows check PASS; lần kiểm tra này **không tái lập được** kết quả Windows đó, nên coi mã Windows (`src/ui.rs`, `src/platform/windows.rs`) là **chưa được type-check xác nhận** cho tới khi chạy `cargo check --target x86_64-pc-windows-gnu` (hoặc `cargo build` trên Windows).
+**Windows (GitHub Actions `windows-latest`, rustc 1.100.1 MSVC, 2026-12-04):** `cargo check --all-targets` PASS, `cargo test` PASS 30/30, `cargo build --release` PASS với `rc.exe` của Windows SDK nhúng logo/manifest (`SETTAB_REQUIRE_RESOURCES=1`), thử CLI (`--help`, `--check-config`, `--demo`) PASS. Lần chạy đầu có 11 cảnh báo clippy kiểu dáng trong `src/ui.rs` (cast thừa, quá nhiều tham số); đã sửa và workflow nay chạy clippy với `-D warnings`.
 
-Việc còn cần làm trên máy Windows thật: build EXE, mở GUI, kiểm tra logo trên titlebar/taskbar, DPI, nhiều màn hình, quyền, foreground policy, cửa sổ đóng giữa thao tác, Auto Start–Stop–Start, Restore/exit với Roblox thật, và so giao diện với EXE gốc. Chưa thể gọi đây là bản phát hành đã kiểm chứng.
+Việc còn cần làm trên máy Windows thật: mở GUI, kiểm tra logo trên titlebar/taskbar, DPI, nhiều màn hình, quyền, foreground policy, cửa sổ đóng giữa thao tác, Auto Start–Stop–Start, Restore/exit với Roblox thật, và so giao diện với EXE gốc. Chưa thể gọi đây là bản phát hành đã kiểm chứng.
 
 ## Build EXE tự động bằng GitHub Actions
 
